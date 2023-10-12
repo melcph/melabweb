@@ -1,0 +1,54 @@
+import React from 'react';
+import CollaborationCard from './collaborationCard';
+
+const organizations = [
+  {
+    name: 'Nordic SMC',
+    url: 'https://nordicsmc.create.aau.dk/',
+    iconSrc: 'nordicsmc.png',
+    iconAlt: 'Nordic SMC collaboration',
+  },
+  {
+    name: 'Microsoft Research',
+    url: 'https://www.microsoft.com/en-us/research/',
+    iconSrc: 'msresearch.jpg',
+    iconAlt: 'Microsoft Research collaboration',
+  },
+  {
+    name: 'Copenhagen Hearing and Balance Center, Rigshospitalet',
+    url: 'https://www.rigshospitalet.dk/afdelinger-og-klinikker/hovedorto/oere-naese-halskirurgi/enheder-og-laboratorier/Sider/center-for-hoerelse-og-balance.aspx',
+    iconSrc: '/chbc.jpg',
+    iconAlt: 'Copenhagen Hearing and Balance Center, Rigshospitalet Collaboration',
+  },
+  {
+    name: 'The Royal Danish Academy of Music',
+    url: 'https://dkdm.dk/en/',
+    iconSrc: '/rdam.jpg',
+    iconAlt: 'Det Kongelige Danske Musikkonservatorium Collaboration',
+  },
+];
+
+const Collaborations = () => {
+  return (
+    <div className="bg-gray-100 dark:bg-gray-800 p-8">
+      <div className="max-w-screen-xl mx-auto">
+        <h2 className="text-left text-xl font-semibold leading-8 text-gray-900 dark:text-white mb-4">
+          We have collaborated with
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+          {organizations.map((org, index) => (
+            <CollaborationCard
+              key={index}
+              name={org.name}
+              url={org.url}
+              iconSrc={org.iconSrc}
+              iconAlt={org.iconAlt}
+            />
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Collaborations;
