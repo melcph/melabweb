@@ -5,7 +5,7 @@ import { Inter } from 'next/font/google'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Multisensory Experience Lab at Aalborg University Copenhagen',
+  title: 'Multisensory Experience Lab at Aalborg University Copenhagen (Me Lab)',
   description: 'Homepage of the Multisensory Experience Lab at Aalborg University Copenhagen',
 }
 

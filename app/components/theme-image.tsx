@@ -11,8 +11,14 @@ type Props = Omit<ImageProps, 'src' | 'priority' | 'loading'> & {
    
     return (
       <>
-        <Image {...rest} src={srcLight} className={styles.imgLight} />
-        <Image {...rest} src={srcDark} className={styles.imgDark} />
+        <a
+            href="https://www.aau.dk/koebenhavn"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+          <Image {...rest} src={srcLight} className={styles.imgLight} />
+          <Image {...rest} src={srcDark} className={styles.imgDark} />
+        </a>
       </>
     )
   }
