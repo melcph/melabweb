@@ -26,25 +26,28 @@ const organizations = [
     iconSrc: '/rdam.jpg',
     iconAlt: 'Det Kongelige Danske Musikkonservatorium Collaboration',
   },
+  
 ];
 
 const Collaborations = () => {
   return (
-    <div className="bg-gray-100 dark:bg-gray-800 p-8">
+    <div className="bg-gray-100 dark:bg-gray-800 p-8 rounded-lg">
       <div className="max-w-screen-xl mx-auto">
         <h2 className="text-left text-xl font-semibold leading-8 text-gray-900 dark:text-white mb-4">
           We have collaborated with
         </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-          {organizations.map((org, index) => (
-            <CollaborationCard
-              key={index}
-              name={org.name}
-              url={org.url}
-              iconSrc={org.iconSrc}
-              iconAlt={org.iconAlt}
-            />
-          ))}
+        <div className="overflow-x-auto">
+          <div className="flex flex-wrap justify-between">
+            {organizations.map((org, index) => (
+              <CollaborationCard
+                key={index}
+                name={org.name}
+                url={org.url}
+                iconSrc={org.iconSrc}
+                iconAlt={org.iconAlt}
+              />
+            ))}
+          </div>
         </div>
       </div>
     </div>
@@ -52,3 +55,4 @@ const Collaborations = () => {
 };
 
 export default Collaborations;
+
