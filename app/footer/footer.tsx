@@ -4,6 +4,7 @@ import {
   FaTwitter,
   FaInstagram,
   FaFacebook,
+  FaYoutube
 } from "react-icons/fa";
 import ThemeImage from "../components/theme-image";
 
@@ -17,6 +18,7 @@ const socialMediaIcons = [
   { url: "https://twitter.com/melabcph?lang=da", icon: <FaTwitter /> },
   // { url: "https://www.instagram.com/your-instagram-url", icon: <FaInstagram /> },
   { url: "https://www.facebook.com/melabcph/", icon: <FaFacebook /> },
+  { url: "https://www.youtube.com/channel/UCJ8u2Z3Hj9Y0Tb5qcGTKMkw", icon: <FaYoutube /> },
 ];
 
 // website name for the footer copywrite
@@ -43,13 +45,16 @@ const getSocialMediaIconColor = (url: string) => {
         return 'blue-600 dark:gray-400'
     }
     else if(url.includes("twitter")) {
-        return 'blue-500 dark:blue-300'
+        return 'blue-600 dark:blue-400'
     }
     else if(url.includes("instagram")) {
-        return 'pink-600 dark:pink-400'
+        return 'pink-600 dark:blue-400'
     }
     else if(url.includes("facebook")) {
-        return 'blue-500 dark:blue-400'
+        return 'blue-600 dark:blue-400'
+    }
+    else if(url.includes("youtube")) {
+        return 'blue-600 dark:blue-400'
     }
     
     return 'blue-600 dark:blue-400' // default color
@@ -58,7 +63,7 @@ const getSocialMediaIconColor = (url: string) => {
 
 const Footer = () => {
   return (
-    <footer className="w-full md:w-1/2 p-10 border-t border-gray-600 dark:border-white">
+    <footer className="w-full md:w-1/2 p-15 border-t border-gray-600 dark:border-white">
       <div className="text-center text-sm p-6">
         {/*<div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-center">*/}
         <div className="flex flex-col md:flex-row justify-center items-center space-y-8 md:space-y-2 md:space-x-32">
