@@ -2,33 +2,33 @@ import React from 'react';
 import CardSection from './cardSection';
 import LabDescription from './labDescription';
 import ResearchCategory from './researchCategory';
-import Collaborations from './collaborations';
 
 const MainSection: React.FC = () => {
   const cards = [
     {
       title: 'Projects',
       description: "Find out what projects we've been working on.",
-      link:
-        'https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app',
+      link: '/projects',
     },
     {
       title: 'People',
-      description: 'Find out who we are, and get to know us!',
-      link:
-        'https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app',
+      description: 'Curious about who we are, and get to know us!',
+      link: '/people',
     },
     {
       title: 'Contact',
       description: 'Have any questions, or want to work with us? Hit us up.',
-      link:
-        'https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app',
+      link: '/contact',
     },
-    // Add more cards as needed
+    {
+      title: 'Collaborations',
+      description: 'We collaborate with many organizations and institutions.',
+      link: '/collaborations',
+    }
   ];
 
   return (
-    <main>
+    <>
         <div className="lg:max-w-5xl lg:w-full lg:mb-0 mx-auto py-10">
       <LabDescription />
       <ul>
@@ -46,11 +46,9 @@ const MainSection: React.FC = () => {
         />
       </ul>
 
-      <Collaborations />
-
     </div>
       <CardSection cards={cards} />
-    </main>
+    </>
   );
 };
 

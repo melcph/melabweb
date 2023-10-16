@@ -1,0 +1,41 @@
+import React from 'react';
+import Image from 'next/image';
+import Link from 'next/link';
+import { Project } from './ProjectTypeSection';
+
+interface ProjectCardProps {
+  project: Project;
+  isSelected: boolean; // Define the isSelected prop
+  onClick: () => void;
+}
+
+const ProjectCard = ({ project, isSelected, onClick }: ProjectCardProps) => {
+  return (
+    <Link href={project.learnMoreUrl} passHref target="_blank">
+      <div className="relative rounded-lg shadow-lg mb-4 overflow-hidden text-stone-200 group hover:bg-gray-900">
+        {/* Image Section */}
+        <div className="relative h-40 md:h-60 lg:h-96 group-hover:scale-105 transition-transform duration-300">
+          <Image
+            src={project.imageUrl}
+            alt={project.title}
+            layout="fill" // Adjust the layout based on your requirements
+            objectFit="cover"
+          />
+        </div>
+
+        {/* Content Section */}
+        <div className="p-4 opacity-100 group-hover:opacity-100 transition-opacity duration-300">
+          <h2 className="text-lg mb-2">{project.title}</h2>
+          <p className="mb-2">{project.description}</p>
+
+          {/* Skills Section */}
+          <div className="mt-2 border-t border-gray-300 py-4">
+            <p className="text-xs">{project.skills.join(" - ")}</p>
+          </div>
+        </div>
+      </div>
+    </Link>
+  );
+};
+
+export default ProjectCard;

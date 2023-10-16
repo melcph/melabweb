@@ -12,7 +12,7 @@ const CardSection: React.FC<CardSectionProps> = ({ cards }) => {
       <h1 className="text-left text-lg font-semibold leading-8 text-gray-900 dark:text-white pb-5">
         What do you want to know about us?
       </h1>
-      <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-4">
         {cards.map((card, index) => (
           <CardItem key={index} {...card} />
         ))}

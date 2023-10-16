@@ -1,5 +1,7 @@
 import React from 'react';
 import CollaborationCard from './collaborationCard';
+import { Navigation } from '../components/nav';
+import Footer from '../footer/footer';
 
 const organizations = [
   {
@@ -31,13 +33,15 @@ const organizations = [
 
 const Collaborations = () => {
   return (
-    <div className="bg-gray-100 dark:bg-gray-800 p-8 rounded-lg">
-      <div className="max-w-screen-xl mx-auto">
-        <h2 className="text-left text-xl font-semibold leading-8 text-gray-900 dark:text-white mb-4">
+    <div className=' min-h-screen'>
+    <Navigation />
+    <div className=" pt-20 p-8 rounded-lg">
+      <div className="max-w-7xl mx-auto">
+        <h2 className="text-center text-xl font-semibold leading-8 text-gray-900 dark:text-white mb-4 border-b-2">
           We have collaborated with
         </h2>
-        <div className="overflow-x-auto">
-          <div className="flex flex-wrap justify-between">
+        <div>
+          <div className="flex flex-wrap justify-center">
             {organizations.map((org, index) => (
               <CollaborationCard
                 key={index}
@@ -50,6 +54,8 @@ const Collaborations = () => {
           </div>
         </div>
       </div>
+    </div>
+    <Footer />
     </div>
   );
 };
