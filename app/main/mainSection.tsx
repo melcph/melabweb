@@ -28,8 +28,8 @@ const MainSection: React.FC = () => {
   ];
 
   return (
-    <>
-        <div className="lg:max-w-5xl lg:w-full lg:mb-0 mx-auto py-10">
+    <div className='flex min-h-screen flex-col items-center justify-between p-6 lg:p-24'>
+        <div className="lg:max-w-5xl lg:w-full lg:mb-0 mx-auto py-10 ">
       <LabDescription />
       <ul>
         <ResearchCategory
@@ -48,7 +48,7 @@ const MainSection: React.FC = () => {
 
     </div>
       <CardSection cards={cards} />
-    </>
+    </div>
   );
 };
 

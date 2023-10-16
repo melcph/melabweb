@@ -68,6 +68,7 @@ const Footer = () => {
       <div className="text-center text-sm p-6">
         {/*<div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-center">*/}
         <div className="flex flex-col md:flex-row justify-center items-center space-y-8 md:space-y-2 md:space-x-32">
+
           <ThemeImage
             alt={"Aalborg University Copenhagen Logo"}
             srcLight={"/aaucph.png"}
@@ -84,12 +85,13 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm hover:text-blue-600 dark:hover:text-blue-400 transition duration-300 block"
-              >
+                >
                 {additionalLink.text}
               </a>
             ))}
           </ul>
         </div>
+            <p className=" pt-3 p-3 text-xs">We are a research group at Aalborg University Copenhagen, <br></br> Department of Architecture, Design and Media Technology.</p>
       </div>
 
       <div className="flex justify-center p-4 pt-4 space-x-4">
