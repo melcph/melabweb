@@ -91,7 +91,7 @@ const Footer = () => {
             ))}
           </ul>
         </div>
-            <p className=" pt-3 p-3 text-xs">We are a research group at Aalborg University Copenhagen, <br></br> Department of Architecture, Design and Media Technology.</p>
+            <p className=" mt-10 p-3 text-xs">We are a research group at Aalborg University Copenhagen, <br></br> Department of Architecture, Design and Media Technology.</p>
       </div>
 
       <div className="flex justify-center p-4 pt-4 space-x-4">
