@@ -8,7 +8,7 @@ interface CardSectionProps {
 
 const CardSection: React.FC<CardSectionProps> = ({ cards }) => {
   return (
-    <div className="bg-black bg-opacity-70">
+    <div className="bg-black bg-opacity-60">
       <div className='container mx-auto px-4 py-20 h-1/3'>
         <h1 className="text-left text-lg font-semibold leading-8 text-gray-900 dark:text-white pb-5">
           What do you want to know about us?

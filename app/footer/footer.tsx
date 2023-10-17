@@ -64,7 +64,7 @@ const getSocialMediaIconColor = (url: string) => {
 const Footer = () => {
   return (
     <div className="flex flex-col items-center justify-between p-6 lg:p-8">
-    <footer className="w-full md:w-1/2 p-15 border-t border-gray-600 dark:border-white ">
+    <footer className="w-full md:w-1/2 p-15 ">
       <div className="text-center text-sm p-6">
         {/*<div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-center">*/}
         <div className="flex flex-col md:flex-row justify-center items-center space-y-8 md:space-y-2 md:space-x-32">
