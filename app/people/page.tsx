@@ -94,20 +94,38 @@ const people = [
     url: "http://www.linkedin.com/in/mels-jagt-81a4301a6",
     iconSrc: "/people/Christian.jpg",
   },
+  {
+    name: "Astrid Pedersen",
+    role: "Student helper",
+    url: "https://www.linkedin.com/in/astrid-pedersen-390296211/",
+    iconSrc: "/people/Astrid.png",
+  },
+  {
+    name: "Signe T. Henriksen",
+    role: "Student helper",
+    url: "https://www.linkedin.com/in/signe-toftgaard-henriksen/",
+    iconSrc: "/people/Signe.png",
+  },
+  {
+    name: "Emil S. Hansen",
+    role: "Student helper",
+    url: "https://www.linkedin.com/in/emil-s%C3%B8nderskov-hansen/",
+    iconSrc: "/people/Emil_SH.png",
+  },
 ];
 
 const People = () => {
   return (
     <div className=" min-h-screen">
       <Navigation />
-      <div className=" pt-20 p-8 rounded-lg">
+      <div className=" pt-20 p-8 bg-opacity-50 bg-black rounded-lg">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-center text-xl font-semibold leading-8 text-gray-900 dark:text-white mb-4 border-b-2">
             Who we are
           </h2>
 
           {/* Faculty members */}
-          <div className=" bg-opacity-10 bg-black rounded-lg">
+          <div>
           {/*}
             <h3 className=" text-center text-base font-semibold leading-8 text-gray-900 dark:text-white mb-4 underline">Faculty members</h3>
           */}
