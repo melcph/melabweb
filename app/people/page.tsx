@@ -28,6 +28,72 @@ const people = [
     url: "https://research.regionh.dk/en/persons/lone-marianne-percy-smith",
     iconSrc: "/people/Lone.png",
   },
+  {
+    name: "Doga Cavdir",
+    role: "Postdoctoral researcher",
+    url: "https://www.dogacavdir.com/",
+    iconSrc: "/people/Doga.png",
+  },
+  {
+    name: "Razvan Paisa",
+    role: "PhD Fellow",
+    url: "http://personprofil.aau.dk/131866?lang=en",
+    iconSrc: "/people/Razvan.png",
+  },
+  {
+    name: "Emil R. Høeg",
+    role: "PhD Fellow",
+    url: "http://personprofil.aau.dk/136589",
+    iconSrc: "/people/Emil.png",
+  },
+  {
+    name: "Jesper Andersen",
+    role: "PhD Fellow",
+    url: "https://www.dkdm.dk/Ansatte/Jesper-Andersen",
+    iconSrc: "/people/Jesper.png",
+  },
+  {
+    name: "Anders Bargum",
+    role: "PhD Fellow",
+    url: "https://www.linkedin.com/in/anders-bargum-b887a81a7/",
+    iconSrc: "/people/Anders_Bargum.png",
+  },
+  {
+    name: "Mark Dourado",
+    role: "PhD Fellow",
+    url: "https://www.linkedin.com/in/mark-dourado-171828164/",
+    iconSrc: "/people/Mark.png",
+  },
+  {
+    name: "Francesco Ganis",
+    role: "PhD Fellow",
+    url: "https://dk.linkedin.com/in/francesco-ganis95",
+    iconSrc: "/people/Francesco_Ganis.png",
+  },
+  {
+    name: "Daniel Reipur",
+    role: "Research Assistant",
+    url: "https://www.linkedin.com/in/daniel-reipur/",
+    iconSrc: "/people/Daniel.png",
+  },
+  {
+    name: "Lasse Embøl",
+    role: "Research Assistant",
+    url: "https://www.linkedin.com/in/emboel/",
+    iconSrc: "/people/Lasse.png",
+  },
+  {
+    name: "Mels Jagt",
+    role: "Research Assistant",
+    url: "http://www.linkedin.com/in/mels-jagt-81a4301a6",
+    iconSrc: "/people/mels.png",
+  },
+  {
+    name: "Christian Tsalidis",
+    role: "Research Assistant",
+    url: "http://www.linkedin.com/in/mels-jagt-81a4301a6",
+    iconSrc: "/people/Christian.jpg",
+  },
 ];
 
 const People = () => {
@@ -37,9 +103,14 @@ const People = () => {
       <div className=" pt-20 p-8 rounded-lg">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-center text-xl font-semibold leading-8 text-gray-900 dark:text-white mb-4 border-b-2">
-            Who we are.
+            Who we are
           </h2>
-          <div>
+
+          {/* Faculty members */}
+          <div className=" bg-opacity-10 bg-black rounded-lg">
+          {/*}
+            <h3 className=" text-center text-base font-semibold leading-8 text-gray-900 dark:text-white mb-4 underline">Faculty members</h3>
+          */}
             <div className="flex flex-wrap justify-center">
               {people.map((person, index) => (
                 <PersonCard
