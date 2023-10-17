@@ -6,23 +6,27 @@ import PersonCard from "./PersonCard";
 const people = [
   {
     name: "Stefania Serafin",
+    role: "Professor & Lab co-director",
     url: "http://personprofil.aau.dk/107881?lang=en#",
-    iconSrc: "people/Stefania.png",
+    iconSrc: "/people/Stefania.png",
   },
   {
     name: "Rolf Nordahl",
+    role: "Associate Professor & Lab co-director",
     url: "http://personprofil.aau.dk/110939",
-    iconSrc: "people/Rolf.png",
+    iconSrc: "/people/Rolf.png",
   },
   {
     name: "Cumhur Erkut",
+    role: "Associate Professor",
     url: "http://personprofil.aau.dk/130223",
-    iconSrc: "people/Cumhur.png",
+    iconSrc: "/people/Cumhur.png",
   },
   {
     name: "Lone Percy-Smith",
-    url: "https://research.regionh.dk/rigshospitalet/en/persons/lone-marianne-percysmith(badfe160-dbe9-46ae-a069-0dd000934e9b).html",
-    iconSrc: "people/Lone.png",
+    role: "Associate Professor",
+    url: "https://research.regionh.dk/en/persons/lone-marianne-percy-smith",
+    iconSrc: "/people/Lone.png",
   },
 ];
 
@@ -41,6 +45,7 @@ const People = () => {
                 <PersonCard
                   key={index}
                   name={person.name}
+                  role= {person.role}
                   url={person.url}
                   pictureSrc={person.iconSrc}
                 />
