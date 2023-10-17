@@ -1,0 +1,22 @@
+import { motion } from 'framer-motion';
+
+interface FeatureCardProps {
+  hoverColor: string;
+  icon: JSX.Element;
+  title: string;
+}
+
+const FeatureCard: React.FC<FeatureCardProps> = ({ hoverColor, icon, title }) => {
+  return (
+    <motion.div 
+      className=" text-center p-6 bg-opacity-10 rounded-lg bg-gray-800 w-40 h-40 flex flex-col items-center justify-center hover:rounded-3xl"
+      whileHover={{ backgroundColor: hoverColor }}
+      transition={{ duration: 0.3 }}
+    >
+      {icon}
+      <h2 className="mt-4 text-xl font-semibold">{title}</h2>
+    </motion.div>
+  );
+}
+
+export default FeatureCard;
