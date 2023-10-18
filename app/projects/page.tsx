@@ -1,7 +1,7 @@
 import React from 'react';
-import { Navigation } from '../components/nav';
 import ProjectTypeSection from './ProjectTypeSection';
 import Footer from '../footer/footer';
+import Navigation from '../components/nav';
 
 const ProjectsPage = () => {
   // Define project data for each project type

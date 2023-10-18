@@ -1,6 +1,6 @@
 import React from 'react';
 import CollaborationCard from './collaborationCard';
-import { Navigation } from '../components/nav';
+import Navigation  from '../components/nav';
 import Footer from '../footer/footer';
 
 const organizations = [

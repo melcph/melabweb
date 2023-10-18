@@ -1,5 +1,5 @@
 import React from "react";
-import { Navigation } from "../components/nav";
+import Navigation  from "../components/nav";
 import Footer from "../footer/footer";
 import PersonCard from "./PersonCard";
 

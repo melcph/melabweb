@@ -62,7 +62,7 @@ const MainSection: React.FC = () => {
         </motion.div>
 
         <motion.a
-          href="/research"
+          href="/projects"
           className="bg-blue-600 hover:bg-blue-700 px-6 py-2 rounded-full text-lg font-semibold transition duration-300"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
