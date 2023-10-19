@@ -9,7 +9,7 @@ const ProjectTypeSection = ({ title }: { title: string }) => {
       <h2 className="text-2xl font-semibold mb-6 underline underline-offset-4 text-center">{title}</h2>
 
       {/* List of Project Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-8 justify-center mx-auto ">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center mx-auto ">
         {allProjects.map((project) => (
           <ProjectCard
             key={project.title}

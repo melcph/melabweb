@@ -49,11 +49,6 @@ export const Project = defineDocumentType(() => ({
       description: 'Image source of the project',
       required: true,
     },
-    learnMoreUrl: {
-      type: 'string',
-      description: 'Link to the project',
-      required: true,
-    },
     skills: {
       type: 'list',
       of: {

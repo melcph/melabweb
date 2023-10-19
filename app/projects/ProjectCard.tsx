@@ -14,7 +14,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
             src={project.imageUrl}
             alt={project.title}
             fill={true}
-            objectFit="cover"
+            style={{objectFit: "cover"}}
           />
         </div>
 
