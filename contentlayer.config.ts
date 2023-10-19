@@ -19,18 +19,66 @@ export const Post = defineDocumentType(() => ({
   computedFields: {
     slug: {
       type: 'string',
-      resolve: (post) => post._raw.flattenedPath,
+      resolve: (post) => post._raw.flattenedPath.replace('posts/', ''),
     },
     url: {
       type: 'string',
-      resolve: (post) => `/posts/${post._raw.flattenedPath}`,
+      resolve: (post) => `${post._raw.flattenedPath}`,
+    },
+  },
+}))
+
+// project type
+export const Project = defineDocumentType(() => ({
+  name: 'Project',
+  filePathPattern: `**/*.mdx`,
+  contentType: 'mdx',
+  fields: {
+    title: {
+      type: 'string',
+      description: 'The title of the project',
+      required: true,
+    },
+    description: {
+      type: 'string',
+      description: 'Description of the project',
+      required: true,
+    },
+    imageUrl: {
+      type: 'string',
+      description: 'Image source of the project',
+      required: true,
+    },
+    learnMoreUrl: {
+      type: 'string',
+      description: 'Link to the project',
+      required: true,
+    },
+    skills: {
+      type: 'list',
+      of: {
+        type: 'string',
+      },
+      description: 'Skills used in the project',
+      required: true,
+    },
+  },
+  computedFields: {
+    slug: {
+      type: 'string',
+      resolve: (project) => project._raw.flattenedPath.replace('projects/', '')
+    },
+    url: {
+      type: 'string',
+      resolve: (project) => project._raw.flattenedPath,
     },
   },
 }))
 
 export default makeSource({
-  contentDirPath: 'posts',
-  documentTypes: [Post],
+  contentDirPath: 'content',
+  contentDirInclude: ['projects'],
+  documentTypes: [Post, Project],
   mdx: {
     remarkPlugins: [],
     rehypePlugins: [],

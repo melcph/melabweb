@@ -1,17 +1,12 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Project } from './ProjectTypeSection';
+import { Project } from 'contentlayer/generated'
 
-interface ProjectCardProps {
-  project: Project;
-  isSelected: boolean; // Define the isSelected prop
-  onClick: () => void;
-}
 
-const ProjectCard = ({ project, isSelected, onClick }: ProjectCardProps) => {
+const ProjectCard = ({ project }: { project: Project }) => {
   return (
-    <Link href={project.learnMoreUrl} passHref target="_blank">
+    <Link href={project.url} passHref>
       <div className="relative rounded-lg shadow-lg mb-4 overflow-hidden text-stone-200 group hover:bg-gray-900">
         {/* Image Section */}
         <div className="relative h-40 md:h-60 lg:h-96 group-hover:scale-105 transition-transform duration-300">

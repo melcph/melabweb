@@ -1,25 +1,8 @@
-"use client";
-import React, { useState } from 'react';
-import ProjectCard from './ProjectCard'; // Import the ProjectCard component
+import ProjectCard from './ProjectCard';
+import { Project, allProjects } from 'contentlayer/generated';
 
-
-export interface Project {
-    id: number;
-    title: string;
-    description: string;
-    imageUrl: string;
-    learnMoreUrl: string;
-    skills: string[]; // Define skills as an array of strings
-    // Add other properties as needed
-  }
-
-const ProjectTypeSection = ({ title, data }: { title: string; data: Project[] }) => {
-    const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+const ProjectTypeSection = ({ title }: { title: string }) => {
   
-    const handleProjectClick = (project: Project) => {
-      setSelectedProject(project === selectedProject ? null : project);
-    };
-
   return (
     <section className="py-8 mx-4 mt-4 lg:mx-0 bg-gray-800 bg-opacity-10 rounded-lg p-4 lg:p-12">
       {/* Project Type Title */}
@@ -27,12 +10,10 @@ const ProjectTypeSection = ({ title, data }: { title: string; data: Project[] })
 
       {/* List of Project Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-8 justify-center mx-auto ">
-        {data.map((project) => (
+        {allProjects.map((project) => (
           <ProjectCard
-            key={project.id}
+            key={project.title}
             project={project}
-            isSelected={project === selectedProject}
-            onClick={() => handleProjectClick(project)}
           />
         ))}
       </div>
