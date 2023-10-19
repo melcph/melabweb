@@ -13,7 +13,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
           <Image
             src={project.imageUrl}
             alt={project.title}
-            layout="fill" // Adjust the layout based on your requirements
+            fill={true}
             objectFit="cover"
           />
         </div>

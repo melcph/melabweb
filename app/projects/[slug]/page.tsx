@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation'
 import { useMDXComponent } from 'next-contentlayer/hooks'
 import { MDXComponents } from 'mdx/types'
 import Image from 'next/image'
+import Navigation from '@/app/components/nav'
+import Footer from '@/app/footer/footer'
 
 // Gets the post for the current page slug
 // Renders the 404 page if the post does not exist. See https://beta.nextjs.org/docs/api-reference/notfound
@@ -39,17 +41,34 @@ export default function Project({ params }: { params: { slug: string } }) {
   const MDXContent = useMDXComponent(project.body.code)
 
   return (
-    <main className=" min-h-screen mx-auto max-w-2xl py-16 text-center">
-      <article className="mx-auto max-w-3xl">
-        <header className="flex flex-col">
-          <h1 className="text-3xl">{project.title}</h1>
-          <Image src={project.imageUrl} alt={project.title} width={500} height={500} />
+    <>
+    <Navigation />
+    <div className=' bg-black bg-opacity-70 min-h-screen'>
+    <main className="mt-16 mx-auto  py-16 ">
+      <article className="mx-auto max-w-5xl">
+        <header className="flex flex-col p-6 rounded-lg bg-black bg-opacity-30">
+          <h1 className=" text-4xl">{project.title}: {project.description}</h1>
+
+          {/* Image Section */}
+          <div className="relative h-40 md:h-60 lg:h-96 mt-6 shadow-lg">
+            <Image
+              src={project.imageUrl}
+              alt={project.title}
+              fill={true}
+              objectFit="cover"
+            />
+          </div>
         </header>
 
-        <div className="prose mt-16">
+        <div className="prose mt-16 lg:prose-lg dark:text-white dark:prose-headings:text-white">
+
           <MDXContent components={mdxComponents} />
         </div>
       </article>
     </main>
+    </div>
+
+    <Footer />
+    </>
   )
 }
