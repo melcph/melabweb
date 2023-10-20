@@ -72,7 +72,7 @@ export const Project = defineDocumentType(() => ({
 
 export default makeSource({
   contentDirPath: 'content',
-  contentDirInclude: ['projects'],
+  contentDirInclude: ['projects', 'posts'],
   documentTypes: [Post, Project],
   mdx: {
     remarkPlugins: [],
