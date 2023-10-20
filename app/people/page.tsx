@@ -138,7 +138,7 @@ const People = () => {
       <Navigation />
       <div className=" pt-20 p-8 bg-opacity-50 bg-black rounded-lg">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-center text-xl font-semibold leading-8 text-gray-900 dark:text-white mb-4 border-b-2">
+          <h2 className="text-center text-3xl font-bold leading-8 text-gray-900 dark:text-white mb-4 border-b-2">
             Who we are
           </h2>
 

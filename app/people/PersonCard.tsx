@@ -1,5 +1,7 @@
-import React from "react";
+"use client";
+import React, { useRef } from "react";
 import Image from "next/image";
+import { motion, useInView } from "framer-motion";
 
 interface PersonCardProps {
   name: string;
@@ -14,8 +16,19 @@ const PersonCard: React.FC<PersonCardProps> = ({
   url,
   pictureSrc,
 }) => {
+
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true });
+
   return (
-    <div className="p-2 lg:m-2 justify-center w-36 rounded-lg shadow-md transition-transform transform hover:-translate-y-2 duration-300 group">
+    <div ref={ref}>
+      <motion.div 
+      className="p-2 lg:m-2 justify-center w-52 rounded-lg shadow-md bg-white dark:bg-gray-800 dark:bg-opacity-50 dark:text-white "
+      initial={{ y: 100, opacity: 0 }}
+      animate={isInView ? { y: 0, opacity: 1 } : { y: 100, opacity: 0 }}
+      transition={{ duration: 0.2 }}
+      whileHover={{ scale: 1.1 }}
+      >
       <a
         href={url}
         target="_blank"
@@ -41,6 +54,7 @@ const PersonCard: React.FC<PersonCardProps> = ({
           {role}
         </p>
       </a>
+      </motion.div>
     </div>
   );
 };
