@@ -6,6 +6,7 @@ import { MDXComponents } from "mdx/types";
 import Image from "next/image";
 import Navigation from "@/app/components/nav";
 import Footer from "@/app/footer/footer";
+import ProjectCard from "../ProjectCard";
 
 // Gets the post for the current page slug
 // Renders the 404 page if the post does not exist. See https://beta.nextjs.org/docs/api-reference/notfound
@@ -33,12 +34,82 @@ export function generateMetadata({
   return { title: post.title, description: post.description };
 }
 
+// Calculates the Jaccard index of two arrays (compute the similarity of two arrays)
+function jaccardIndex(a: string[], b: string[]) { 
+  const intersection = a.filter(element => b.includes(element)); 
+  // const union = [...new Set([...a, ...b])]; 
+  const union = arrayUnion(a, b); 
+  return intersection.length / union.length; 
+}
+
+function arrayUnion(a: string[], b: string[]) {
+  const union: string[] = [];
+  a.concat(b).forEach((element) => {
+    if(union.indexOf(element) === -1) {
+      union.push(element);
+    }
+  });
+  return union;
+}
+
+
+function getRelatedProjects(project: Project): Project[] { 
+  const rankings: { [key: number]: { index: number, score: number }[] } = {};
+
+  // console.log("All Projects: " + allProjects);
+
+  allProjects.forEach((project, index) => {
+    // console.log("Project: " + project.skills);
+    const scores = allProjects.map((otherProject, otherIndex ) => ({
+      index: otherIndex,
+      score: jaccardIndex(project.skills, otherProject.skills),
+    })).filter(({ index: otherIndex }) => otherIndex !== index); // exclude the current project itself
+    
+    // console log each project with their scores
+    /*
+    scores.forEach((score) => {
+      console.log("Project: " + project.title + " with score: " + score.score);
+    });
+    */
+
+    rankings[index] = scores.sort((a, b) => b.score - a.score); // sort in descending order
+    
+  });
+
+  /*
+  // console log all the rankings with their scores with a for loop in descending order
+  for(let i = 0; i < allProjects.length; i++) {
+    console.log("Project: " + allProjects[i].title + " with scores: " + rankings[i].map(({ score }) => score));    
+  }
+  */
+
+  // get the raking for the current project
+  const currentProjectRanking = rankings[allProjects.indexOf(project)];
+
+  // related projects are the top 3 projects with the highest scores
+  const relatedProjects: Project[] = currentProjectRanking.slice(0, 3).map(({ index }) => allProjects[index]);
+
+  /*
+  console.log("current ranking: " + currentProjectRanking.map(({ score }) => score));
+
+  // console log the related projects with their skills and relevant scores
+  relatedProjects.forEach((relatedProject) => {
+    console.log("Related Project: " + relatedProject.title + " with skills: " + relatedProject.skills + " with score: " + jaccardIndex(project.skills, relatedProject.skills));
+  });
+  */
+
+  return relatedProjects;
+
+}
+
 // Add your custom React components here to use them in your MDX files
 const mdxComponents: MDXComponents = {};
 
 export default function Project({ params }: { params: { slug: string } }) {
   const project = getProject(params.slug);
   const MDXContent = useMDXComponent(project.body.code);
+
+  const relatedProjects: Project[] = getRelatedProjects(project);
 
   return (
     <>
@@ -67,6 +138,22 @@ export default function Project({ params }: { params: { slug: string } }) {
             </div>
           </article>
         </main>
+
+        {/* Related Projects Section */}
+        <div className="py-8 mx-4 mt-4 lg:mx-0 bg-gray-800 bg-opacity-10 rounded-lg p-4 lg:p-12">
+        <div className="flex flex-col justify-center items-center">
+          <h1 className="text-4xl text-white m-4">Related Projects</h1>
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center mx-auto ">
+            {relatedProjects.map((project) => (
+              <ProjectCard
+                key={project.title}
+                project={project}
+              />
+            ))}
+          </div>
+        </div>
+        </div>
+
       </div>
 
       <Footer />
