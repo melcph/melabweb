@@ -23,7 +23,8 @@ const PersonCard: React.FC<PersonCardProps> = ({
   return (
     <div ref={ref}>
       <motion.div 
-      className="p-2 lg:m-2 justify-center w-52 rounded-lg shadow-md bg-white dark:bg-gray-800 dark:bg-opacity-50 dark:text-white "
+      className="p-2 lg:m-2 justify-center w-52  dark:text-white "
+      // className="p-2 lg:m-2 justify-center w-52 rounded-lg shadow-md bg-white dark:bg-gray-800 dark:bg-opacity-90 dark:text-white "
       initial={{ y: 100, opacity: 0 }}
       animate={isInView ? { y: 0, opacity: 1 } : { y: 100, opacity: 0 }}
       transition={{ duration: 0.2 }}

@@ -130,6 +130,12 @@ const people = [
     url: "https://www.linkedin.com/in/emil-s%C3%B8nderskov-hansen/",
     iconSrc: "/images/people/Emil_SH.png",
   },
+  {
+    name: "Emil L. Christensen",
+    role: "Intern",
+    url: "https://dk.linkedin.com/in/emil-linddahl-christensen-4343701a3",
+    iconSrc: "/images/people/Emil_lc.jpg",
+  },
 ];
 
 const People = () => {

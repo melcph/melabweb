@@ -14,6 +14,7 @@ const ProjectTypeSection = ({ title }: { title: string }) => {
           <ProjectCard
             key={project.title}
             project={project}
+            comesFromRelatedProjects={false}
           />
         ))}
       </div>

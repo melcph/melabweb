@@ -4,9 +4,14 @@ import Link from 'next/link';
 import { Project } from 'contentlayer/generated'
 
 
-const ProjectCard = ({ project }: { project: Project }) => {
+const ProjectCard = ({ project, comesFromRelatedProjects }: { project: Project, comesFromRelatedProjects: boolean }) => {
+
+  const projectUrl = !comesFromRelatedProjects ? project.url: project.urlAsRelatedProject;
+  
+  // console.log("comesFromRelatedProjects: " + comesFromRelatedProjects);
+
   return (
-    <Link href={project.url} passHref>
+    <Link href={projectUrl} passHref>
       <div className="relative rounded-lg shadow-lg mb-4 overflow-hidden text-stone-200 group hover:bg-gray-900">
         {/* Image Section */}
         <div className="relative h-40 md:h-60 lg:h-96 group-hover:scale-105 transition-transform duration-300">

@@ -67,6 +67,10 @@ export const Project = defineDocumentType(() => ({
       type: 'string',
       resolve: (project) => project._raw.flattenedPath,
     },
+    urlAsRelatedProject: {
+      type: 'string',
+      resolve: (project) => project._raw.flattenedPath.replace('projects/', ''),
+    },
   },
 }))
 
