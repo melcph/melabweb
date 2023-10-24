@@ -49,7 +49,7 @@ const Navigation: React.FC = () => {
           <div className="block lg:hidden">
             <button
               onClick={toggleMenu}
-              className="text-white focus:outline-none"
+              className="dark:text-white focus:outline-none"
             >
               <svg
                 className="w-6 h-6"
@@ -80,25 +80,25 @@ const Navigation: React.FC = () => {
               <div className="text-md lg:flex-grow lg:flex lg:justify-end">
                 <Link
                   href="/projects"
-                  className="block mt-4 lg:inline-block lg:mt-0 text-white mr-4"
+                  className="block mt-4 lg:inline-block lg:mt-0 text-gray-900 dark:text-white mr-4"
                 >
                   Projects
                 </Link>
                 <Link
                   href="/people"
-                  className="block mt-4 lg:inline-block lg:mt-0 text-white mr-4"
+                  className="block mt-4 lg:inline-block lg:mt-0 text-gray-900 dark:text-white mr-4"
                 >
                   People
                 </Link>
                 <Link
                   href="/collaborations"
-                  className="block mt-4 lg:inline-block lg:mt-0 text-white mr-4"
+                  className="block mt-4 lg:inline-block lg:mt-0 text-gray-900 dark:text-white mr-4"
                 >
                   Collaborations
                 </Link>
                 <Link
                   href="/contact"
-                  className="block mt-4 lg:inline-block lg:mt-0 text-white"
+                  className="block mt-4 lg:inline-block lg:mt-0 text-gray-900 dark:text-white"
                 >
                   Contact
                 </Link>
