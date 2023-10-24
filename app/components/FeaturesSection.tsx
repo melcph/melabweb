@@ -4,7 +4,7 @@ import { PiVirtualReality } from 'react-icons/pi'
 
 export default function Features() {
   return (
-    <div className=" bg-opacity-10 bg-black text-white p-12 flex flex-col items-center justify-center mx-auto">
+    <div className="   dark:bg-opacity-10 dark:bg-black dark:text-white p-12 flex flex-col items-center justify-center mx-auto">
       <h1 className="text-5xl mb-4">We are multidisciplinary </h1>
       <h2 className="text-xl mb-12">Our research includes a variety of topics</h2>
 

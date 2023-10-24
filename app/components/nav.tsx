@@ -16,31 +16,31 @@ const Navigation: React.FC = () => {
       <div className="container mx-auto lg:p-0">
         <div className="flex justify-between lg:flex-grow-0">
           <Link href="/" passHref>
-            <div className="text-white font-bold text-2xl hover:text-blue-200">ME Lab</div>
+            <div className="text-gray-900 dark:text-white font-bold text-2xl hover:text-blue-200">ME Lab</div>
           </Link>
 
           <div className="text-md hidden lg:flex lg:justify-end">
             <Link
               href="/projects"
-              className="block mt-4 lg:inline-block lg:mt-0 text-white mr-4 hover:text-blue-200"
+              className="block mt-4 lg:inline-block lg:mt-0 text-gray-900 dark:text-white mr-4 hover:text-blue-200"
             >
               Projects
             </Link>
             <Link
               href="/people"
-              className="block mt-4 lg:inline-block lg:mt-0 text-white mr-4 hover:text-blue-200"
+              className="block mt-4 lg:inline-block lg:mt-0 text-gray-900 dark:text-white mr-4 hover:text-blue-200"
             >
               People
             </Link>
             <Link
               href="/collaborations"
-              className="block mt-4 lg:inline-block lg:mt-0 text-white mr-4 hover:text-blue-200"
+              className="block mt-4 lg:inline-block lg:mt-0 text-gray-900 dark:text-white mr-4 hover:text-blue-200"
             >
               Collaborations
             </Link>
             <Link
               href="/contact"
-              className="block mt-4 lg:inline-block lg:mt-0 text-white hover:text-blue-200"
+              className="block mt-4 lg:inline-block lg:mt-0 text-gray-900 dark:text-white hover:text-blue-200"
             >
               Contact
             </Link>

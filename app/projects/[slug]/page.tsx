@@ -114,10 +114,10 @@ export default function Project({ params }: { params: { slug: string } }) {
   return (
     <>
       <Navigation />
-      <div className=" bg-black bg-opacity-70 min-h-screen">
+      <div className=" dark:bg-black bg-opacity-70 min-h-screen">
         <main className="mt-16 mx-auto  py-16 ">
           <article className="mx-auto max-w-5xl">
-            <header className="flex flex-col p-6 rounded-lg bg-black bg-opacity-30">
+            <header className="flex flex-col p-6 rounded-lg dark:bg-black bg-opacity-30">
               <h1 className=" text-4xl">
                 {project.title}: {project.description}
               </h1>
@@ -140,9 +140,9 @@ export default function Project({ params }: { params: { slug: string } }) {
         </main>
 
         {/* Related Projects Section */}
-        <div className="py-8 mx-4 mt-4 lg:mx-0 bg-gray-800 bg-opacity-10 rounded-lg p-4 lg:p-12">
+        <div className="py-8 mx-4 mt-4 lg:mx-0 bg-sky-200 dark:bg-gray-800 bg-opacity-10 rounded-lg p-4 lg:p-12">
         <div className="flex flex-col justify-center items-center">
-          <h1 className="text-4xl text-white m-4">Related Projects</h1>
+          <h1 className="text-4xl dark:text-white m-4">Related Projects</h1>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center mx-auto ">
             {relatedProjects.map((project) => (
               <ProjectCard

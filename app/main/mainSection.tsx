@@ -70,7 +70,7 @@ const MainSection: React.FC = () => {
 
   return (
     <>
-      <div ref={ref} className=" bg-opacity-70 bg-gray-900 text-white">
+      <div ref={ref} className=" bg-opacity-70 bg-blue-300 dark:bg-gray-900 dark:text-white">
         <motion.div
           className="container mx-auto px-4 py-16"
           variants={animContainer}
@@ -100,7 +100,7 @@ const MainSection: React.FC = () => {
 
           <motion.a
             href="/projects"
-            className="bg-blue-600 hover:bg-blue-700 px-6 py-2 rounded-full text-lg font-semibold transition duration-300"
+            className="bg-blue-400 dark:bg-blue-600 hover:bg-blue-500 dark:hover:bg-blue-700 px-6 py-2 rounded-full text-lg font-semibold transition duration-300"
             variants={animItem}
           >
             Explore Our Research

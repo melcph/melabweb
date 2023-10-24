@@ -12,7 +12,7 @@ const ProjectCard = ({ project, comesFromRelatedProjects }: { project: Project, 
 
   return (
     <Link href={projectUrl} passHref>
-      <div className="relative rounded-lg shadow-lg mb-4 overflow-hidden text-stone-200 group hover:bg-gray-900">
+      <div className="relative rounded-lg shadow-lg mb-4 overflow-hidden dark:text-stone-200 group hover:bg-slate-200 dark:hover:bg-gray-900">
         {/* Image Section */}
         <div className="relative h-40 md:h-60 lg:h-96 group-hover:scale-105 transition-transform duration-300">
           <Image

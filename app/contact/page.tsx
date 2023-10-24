@@ -7,7 +7,7 @@ const Contact = () => {
     <>
     <Navigation />
     <div className="min-h-screen">
-        <div className="bg-black bg-opacity-30">
+        <div className=" bg-sky-200 bg-opacity-30 dark:bg-opacity-20 dark:bg-black">
 
       <div className="max-w-7xl mx-auto">
         <div className="pt-32 p-4 pb-12 prose mt-16 lg:prose-lg dark:text-white dark:prose-headings:text-white dark:prose-a:text-white ">

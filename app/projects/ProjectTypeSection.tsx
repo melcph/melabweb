@@ -4,7 +4,7 @@ import { Project, allProjects } from 'contentlayer/generated';
 const ProjectTypeSection = ({ title }: { title: string }) => {
   
   return (
-    <section className="py-8 mx-4 mt-4 lg:mx-0 bg-gray-800 bg-opacity-10 rounded-lg p-4 lg:p-12">
+    <section className="py-8 mx-4 mt-4 lg:mx-0 dark:bg-gray-800 bg-opacity-10 rounded-lg p-4 lg:p-12">
       {/* Project Type Title */}
       <h2 className="text-2xl font-semibold mb-6 underline underline-offset-4 text-center">{title}</h2>
 

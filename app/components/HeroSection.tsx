@@ -17,7 +17,7 @@ const HeroSection: React.FC = () => {
           priority
         />
 
-        <h1 className=" text-5xl p-3 lg:text-7xl text-center font-bold text-zinc-100 dark:text-zinc-100">
+        <h1 className=" text-5xl p-3 lg:text-7xl text-center font-bold text-zinc-900 dark:text-zinc-100">
           Multisensory <br></br> Experience Lab
         </h1>
 
@@ -32,7 +32,7 @@ const HeroSection: React.FC = () => {
         */}
 
         {/* A paragraph explaining what the lab is */}
-        <p className="text-center text-xl p-3 lg:text-2xl text-zinc-100 dark:text-zinc-100">
+        <p className="text-center text-xl p-3 lg:text-2xl text-zinc-900 dark:text-zinc-100">
             We develop novel technologies that simulate and extend the human senses. <br></br>
         </p>
       </div>
