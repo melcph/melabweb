@@ -8,12 +8,13 @@ const HeroSection: React.FC = () => {
         
         <Image
           // className="relative dark:drop-shadow-[0_0_0.3rem_#ffffff70]"
-          className="relative dark:drop-shadow-[0_0_8rem_#ffffff] dark:invert-0"
-          src="/melab.png"
+          className=" mt-10 relative dark:drop-shadow-[0_0_8rem_#ffffff] dark:invert-0"
+          src="/melabcolor.png"
+          // src="/melabbw.png"
           // src={"/melab.svg"}
           alt="Multisensory Experience Lab Logo"
           width={180*2}
-          height={37*2}
+          height={180*2}
           priority
         />
 
