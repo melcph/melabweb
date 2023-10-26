@@ -17,7 +17,7 @@ export default function Features() {
         <FeatureCard 
           hoverColor="#004074" // color code equivalent of bg-yellow-400
           icon={<span className="text-3xl"><PiVirtualReality/></span>}
-          title="Virtual reality"
+          title="Extended reality"
         />
         <FeatureCard 
           hoverColor="#004074" // color code equivalent of bg-yellow-400
