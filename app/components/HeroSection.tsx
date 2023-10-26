@@ -8,7 +8,7 @@ const HeroSection: React.FC = () => {
         
         <Image
           // className="relative dark:drop-shadow-[0_0_0.3rem_#ffffff70]"
-          className=" mt-10 relative dark:drop-shadow-[0_0_8rem_#ffffff] dark:invert-0"
+          className=" mt-10 relative sm:dark:shadow-sm dark:drop-shadow-[0_0_8rem_#ffffff] dark:invert-0"
           src="/melabcolor.png"
           // src="/melabbw.png"
           // src={"/melab.svg"}
