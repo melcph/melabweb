@@ -133,7 +133,7 @@ export default function Project({ params }: { params: { slug: string } }) {
               </div>
             </header>
 
-            <div className="prose m-6 mt-16 lg:prose-lg dark:text-white dark:prose-headings:text-white dark:prose-a:text-white">
+            <div className="prose m-6 mt-16 lg:prose-lg  prose-quoteless prose-blockquote:text-lg dark:text-white dark:prose-headings:text-white dark:prose-a:text-white dark:prose-blockquote:text-white">
               <MDXContent components={mdxComponents} />
             </div>
           </article>

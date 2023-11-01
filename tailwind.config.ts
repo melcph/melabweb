@@ -18,6 +18,14 @@ const config: Config = {
         50: '.5',
         75: '.75',
       },
+      typography: {
+        quoteless: {
+          css: {
+            'blockquote p:first-of-type::before': { content: 'none' },
+            'blockquote p:last-of-type::after': { content: 'none' },
+          }
+        }
+      }
     },
   },
   plugins: [require('@tailwindcss/typography')],
