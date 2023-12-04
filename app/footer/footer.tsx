@@ -28,11 +28,11 @@ const siteName = "Multisensory Experience Lab";
 const additionalLinks = [
   {
     url: "https://vbn.aau.dk/en/organisations/multisensory-experience-laboratory/publications/",
-    text: "Research",
+    text: "Publications",
   },
   { url: "/people", text: "People" },
-  { url: "/news", text: "News" },
-  { url: "/booking", text: "Booking" },
+  // { url: "/news", text: "News" },
+  // { url: "/booking", text: "Booking" },
   { url: "/contact", text: "Contact" },
 ];
 
