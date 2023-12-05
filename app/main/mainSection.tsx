@@ -100,7 +100,7 @@ const MainSection: React.FC = () => {
 
           <motion.a
             href="/projects"
-            className="bg-blue-400 dark:bg-blue-600 hover:bg-blue-500 dark:hover:bg-blue-700 px-6 py-2 rounded-full text-lg font-semibold transition duration-300"
+            className="bg-blue-400 dark:bg-opacity-50 dark:bg-blue-600 hover:bg-blue-500 dark:hover:bg-blue-700 px-6 py-2 rounded-full text-lg font-semibold transition duration-300"
             variants={animItem}
           >
             Explore Our Research

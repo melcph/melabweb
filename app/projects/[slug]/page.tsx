@@ -133,14 +133,14 @@ export default function Project({ params }: { params: { slug: string } }) {
               </div>
             </header>
 
-            <div className="prose m-6 mt-16 lg:prose-lg  prose-quoteless prose-blockquote:text-lg dark:text-white dark:prose-headings:text-white dark:prose-a:text-white dark:prose-blockquote:text-white">
+            <div className="prose m-6 mt-16 lg:prose-lg prose-quoteless prose-blockquote:text-lg dark:text-white dark:prose-headings:text-white dark:prose-a:text-white dark:prose-blockquote:text-white">
               <MDXContent components={mdxComponents} />
             </div>
           </article>
         </main>
 
         {/* Related Projects Section */}
-        <div className="py-8 mx-4 mt-4 lg:mx-0 bg-sky-200 dark:bg-gray-800 bg-opacity-10 rounded-lg p-4 lg:p-12">
+        <div className="py-8 mx-4 mt-4 lg:mx-0 bg-sky-200 dark:bg-gray-800 bg-opacity-10 dark:bg-opacity-50 rounded-lg p-4 lg:p-12">
         <div className="flex flex-col justify-center items-center">
           <h1 className="text-4xl dark:text-white m-4">Related Projects</h1>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center mx-auto ">

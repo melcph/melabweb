@@ -1,5 +1,5 @@
 import FeatureCard from "./FeatureCard";
-import { FaHandsClapping, FaComputer, FaBrain, FaWaveSquare, FaLightbulb } from 'react-icons/fa6';
+import { FaHandsClapping, FaComputer, FaPeopleGroup, FaWaveSquare, FaLightbulb } from 'react-icons/fa6';
 import { PiVirtualReality } from 'react-icons/pi'
 
 export default function Features() {
@@ -22,7 +22,7 @@ export default function Features() {
         <FeatureCard 
           hoverColor="#004074" // color code equivalent of bg-yellow-400
           icon={<span className="text-3xl"><FaWaveSquare/></span>}
-          title="Sound and music computing"
+          title="Sonic interaction design"
         />
         <FeatureCard 
           hoverColor="#004074" // color code equivalent of bg-yellow-400
@@ -31,13 +31,13 @@ export default function Features() {
         />
         <FeatureCard 
           hoverColor="#004074" // color code equivalent of bg-yellow-400
-          icon={<span className="text-3xl"><FaBrain/></span>}
-          title="Brain computer interfaces"
+          icon={<span className="text-3xl"><FaPeopleGroup/></span>}
+          title="Participatory design"
         />
         <FeatureCard 
           hoverColor="#004074" // color code equivalent of bg-yellow-400
           icon={<span className="text-3xl"><FaLightbulb/></span>}
-          title="Perception and cognition"
+          title="Multisensory interactions"
         />
 
         {/* Add other cards similarly */}

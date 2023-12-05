@@ -7,7 +7,7 @@ const HeroSection: React.FC = () => {
     <>
         <div className="relative w-full h-screen">
         
-        <BackgroundVideo src='/videos/smc_small.mp4' />
+        <BackgroundVideo src='/videos/smc_smaller.mp4' />
 
         <div className=" absolute top-0 left-0 w-full h-full flex items-center justify-center flex-col p-6 lg:p-24 ">
 
@@ -37,7 +37,7 @@ const HeroSection: React.FC = () => {
 
         {/* A paragraph explaining what the lab is */}
         <p className="text-center text-xl p-3 lg:text-2xl text-zinc-100">
-            We develop novel technologies that simulate and extend the human senses. <br></br>
+            We develop novel technologies that simulate and augment the human senses with a human centered approach. <br></br>
         </p>
         </div>
 

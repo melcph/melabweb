@@ -9,8 +9,8 @@ interface FeatureCardProps {
 const FeatureCard: React.FC<FeatureCardProps> = ({ hoverColor, icon, title }) => {
   return (
     <motion.div 
-      className=" text-center p-6 bg-sky-200 dark:bg-opacity-10 rounded-lg dark:bg-gray-800 w-40 h-40 flex flex-col items-center justify-center hover:rounded-3xl"
-      whileHover={{ backgroundColor: hoverColor }}
+      className=" text-center p-6 bg-sky-200 dark:bg-opacity-10 rounded-lg dark:bg-gray-800 w-40 h-40 flex flex-col items-center justify-center hover:rounded-3xl hover:dark:bg-blue-900 hover:dark:bg-opacity-30"
+      // whileHover={{ backgroundColor: hoverColor }}
       transition={{ duration: 0.3 }}
     >
       {icon}
