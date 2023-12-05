@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'Multisensory Experience Lab at Aalborg University Copenhagen (Me Lab)',
-  description: 'Homepage of the Multisensory Experience Lab at Aalborg University Copenhagen',
+  description: 'Homepage of the Multisensory Experience Lab at Aalborg University Copenhagen. We develop novel technologies that simulate and augment the human senses with a human centered approach.',
 }
 
 export default function RootLayout({
@@ -17,12 +17,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <link
-        rel="icon"
-        href="/melabcolor.png"
-        type="image/png"
-        sizes="any"
-      />
+      <link rel="icon" href="/favicon.ico" sizes="any" />
       <body className={inter.className}>
         {children}
         <Analytics />
