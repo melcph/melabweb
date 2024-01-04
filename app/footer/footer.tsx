@@ -33,6 +33,8 @@ const additionalLinks = [
   { url: "/people", text: "People" },
   // { url: "/news", text: "News" },
   // { url: "/booking", text: "Booking" },
+  { url: "/projects", text: "Projects"},
+  { url: "/collaborations", text: "Collaborations"},
   { url: "/contact", text: "Contact" },
 ];
 

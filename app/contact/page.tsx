@@ -16,7 +16,7 @@ const Contact = () => {
                 Stefania Serafin
               </a>
               <p>Full Professor and Lab co-director</p>
-              <a href="mailto:sts@create.aau.dk">sts (@) create.aau.dk</a>
+              <a href="mailto:sts@create.aau.dk">sts@create.aau.dk</a>
               <p>Aalborg University Copenhagen</p>
               <p>A.C. Meyers Vænge 15, 2450 Copenhagen, DK</p>
             </div>

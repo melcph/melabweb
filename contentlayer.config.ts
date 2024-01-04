@@ -57,6 +57,11 @@ export const Project = defineDocumentType(() => ({
       description: 'Skills used in the project',
       required: true,
     },
+    finished: {
+      type: 'boolean',
+      description: 'Is the project finished?',
+      required: false,
+    },
   },
   computedFields: {
     slug: {

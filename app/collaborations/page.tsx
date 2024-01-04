@@ -49,7 +49,7 @@ const publicSector = [
   {
     name: "Region H",
     url: "https://www.regionh.dk/",
-    iconSrc: "/images/collaborations/regionH.png",
+    iconSrc: "/images/collaborations/RegionH.png",
     iconAlt: "The Capital Region of Denmark Collaboration",
   },
   {
