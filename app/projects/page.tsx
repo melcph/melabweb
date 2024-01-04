@@ -1,11 +1,12 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { use, useEffect, useState } from "react";
 import ProjectTypeSection from "./ProjectTypeSection";
 import Footer from "../footer/footer";
 import Navigation from "../components/nav";
 import { Project, allProjects } from 'contentlayer/generated';
 import AnimatedTabs, { Tab } from "../components/AnimatedTabs";
+import { useRouter, useSearchParams } from "next/navigation";
 
 
 function getPastProjects(): Project[] {
@@ -20,40 +21,73 @@ function getCurrentProjects(): Project[] {
 
 const ProjectsPage = () => {
   
+  const searchParams = useSearchParams();
+
+  // 1. accessible interaction design
+  // 2. extended reality
+  // 3. sonic interaction design
+  // 4. haptic interfaces
+  // 5. participatory design
+  // 6. multisensory interactions
+  const tabs: Tab[] = [
+    { id: 'all', label: 'All' },
+    { id: 'accessible-interaction-design', label: 'Accessible Interaction Design' },
+    { id: 'extended-reality', label: 'Extended Reality' },
+    { id: 'sonic-interaction-design', label: 'Sonic Interaction Design' },
+    { id: 'haptic-interfaces', label: 'Haptic Interfaces' },
+    { id: 'participatory-design', label: 'Participatory Design' },
+    { id: 'multisensory-interactions', label: 'Multisensory Interactions' },
+  ];
+  
+
+  const [activeTab, setActiveTab] = useState<Tab>(tabs[0]); // default tab is "All" tab, i.e. tabs[0]
   const [pastProjects, setPastProjects] = useState<Project[]>(getPastProjects());
   const [currentProjects, setCurrentProjects] = useState<Project[]>(getCurrentProjects());
+  
+
+  useEffect(() => {
+    const activeTabQueryParam = searchParams.get("activeTab");
+    if( activeTabQueryParam) {
+      const activeTab = { id: activeTabQueryParam, label: activeTabQueryParam };
+      handleTabChange(activeTab);
+    }
+  }, [searchParams]);
 
   const handleTabChange = (tab: Tab) => { 
     console.log("Tab changed to: " + tab.id);
 
+    setActiveTab(tab);
+
     switch (tab.id) {
-      case "all":
+      // go through each tab and set the corresponding projects using the tabs id from the tabs array
+      // all projects
+      case tabs[0].id:
         setPastProjects(getPastProjects());
         setCurrentProjects(getCurrentProjects());
         break;
-      case "accessible-interaction-design":
-        setPastProjects(getPastProjects().filter((p) => p.skills.includes("Accessible Interaction Design")));
-        setCurrentProjects(getCurrentProjects().filter((p) => p.skills.includes("Accessible Interaction Design")));
+      case tabs[1].id:
+        setPastProjects(getPastProjects().filter((project) => project.skills.includes(tabs[1].label)));
+        setCurrentProjects(getCurrentProjects().filter((project) => project.skills.includes(tabs[1].label)));
         break;
-      case "extended-reality":
-        setPastProjects(getPastProjects().filter((p) => p.skills.includes("Extended Reality")));
-        setCurrentProjects(getCurrentProjects().filter((p) => p.skills.includes("Extended Reality")));
+      case tabs[2].id:
+        setPastProjects(getPastProjects().filter((project) => project.skills.includes(tabs[2].label)));
+        setCurrentProjects(getCurrentProjects().filter((project) => project.skills.includes(tabs[2].label)));
         break;
-      case "sonic-interaction-design":
-        setPastProjects(getPastProjects().filter((p) => p.skills.includes("Sonic Interaction Design")));
-        setCurrentProjects(getCurrentProjects().filter((p) => p.skills.includes("Sonic Interaction Design")));
+      case tabs[3].id:
+        setPastProjects(getPastProjects().filter((project) => project.skills.includes(tabs[3].label)));
+        setCurrentProjects(getCurrentProjects().filter((project) => project.skills.includes(tabs[3].label)));
         break;
-      case "haptic-interfaces":
-        setPastProjects(getPastProjects().filter((p) => p.skills.includes("Haptic Interfaces")));
-        setCurrentProjects(getCurrentProjects().filter((p) => p.skills.includes("Haptic Interfaces")));
+      case tabs[4].id:
+        setPastProjects(getPastProjects().filter((project) => project.skills.includes(tabs[4].label)));
+        setCurrentProjects(getCurrentProjects().filter((project) => project.skills.includes(tabs[4].label)));
         break;
-      case "participatory-design":
-        setPastProjects(getPastProjects().filter((p) => p.skills.includes("Participatory Design")));
-        setCurrentProjects(getCurrentProjects().filter((p) => p.skills.includes("Participatory Design")));
+      case tabs[5].id:
+        setPastProjects(getPastProjects().filter((project) => project.skills.includes(tabs[5].label)));
+        setCurrentProjects(getCurrentProjects().filter((project) => project.skills.includes(tabs[5].label)));
         break;
-      case "multisensory-interactions":
-        setPastProjects(getPastProjects().filter((p) => p.skills.includes("Multisensory Interactions")));
-        setCurrentProjects(getCurrentProjects().filter((p) => p.skills.includes("Multisensory Interactions")));
+      case tabs[6].id:
+        setPastProjects(getPastProjects().filter((project) => project.skills.includes(tabs[6].label)));
+        setCurrentProjects(getCurrentProjects().filter((project) => project.skills.includes(tabs[6].label)));
         break;
       default:
         setPastProjects(getPastProjects());
@@ -110,7 +144,7 @@ const ProjectsPage = () => {
             </h3>
           </header>   
 
-          <AnimatedTabs onTabChange={handleTabChange}/>       
+          <AnimatedTabs tabs={tabs} activeTab={activeTab} onTabChange={handleTabChange}/>       
           
           {/* Current Projects, if there are any */}
           {currentProjects.length > 0 && (

@@ -13,31 +13,37 @@ export default function Features() {
           hoverColor="#004074" // color code equivalent of bg-yellow-400
           icon={ <span className="text-3xl"><FaComputer/></span>}
           title="Accessible interaction design"
+          id="accessible-interaction-design"
         />
         <FeatureCard 
           hoverColor="#004074" // color code equivalent of bg-yellow-400
           icon={<span className="text-3xl"><PiVirtualReality/></span>}
           title="Extended reality"
+          id="extended-reality"
         />
         <FeatureCard 
           hoverColor="#004074" // color code equivalent of bg-yellow-400
           icon={<span className="text-3xl"><FaWaveSquare/></span>}
           title="Sonic interaction design"
+          id="sonic-interaction-design"
         />
         <FeatureCard 
           hoverColor="#004074" // color code equivalent of bg-yellow-400
           icon={<span className="text-3xl"><FaHandsClapping/></span>}
           title="Haptic interfaces"
+          id="haptic-interfaces"
         />
         <FeatureCard 
           hoverColor="#004074" // color code equivalent of bg-yellow-400
           icon={<span className="text-3xl"><FaPeopleGroup/></span>}
           title="Participatory design"
+          id="participatory-design"
         />
         <FeatureCard 
           hoverColor="#004074" // color code equivalent of bg-yellow-400
           icon={<span className="text-3xl"><FaLightbulb/></span>}
           title="Multisensory interactions"
+          id="multisensory-interactions"
         />
 
         {/* Add other cards similarly */}
