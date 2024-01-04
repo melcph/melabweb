@@ -1,8 +1,11 @@
-import React from "react";
+"use client";
+
+import React, { useState } from "react";
 import ProjectTypeSection from "./ProjectTypeSection";
 import Footer from "../footer/footer";
 import Navigation from "../components/nav";
 import { Project, allProjects } from 'contentlayer/generated';
+import AnimatedTabs, { Tab } from "../components/AnimatedTabs";
 
 
 function getPastProjects(): Project[] {
@@ -11,17 +14,53 @@ function getPastProjects(): Project[] {
 }
 
 function getCurrentProjects(): Project[] {
-  console.log("getting current projects ");
   const currentProjects = allProjects.filter((project) => project.finished === false || typeof project.finished === 'undefined');
   return currentProjects;
 }
 
 const ProjectsPage = () => {
   
-  const pastProjects: Project[] = getPastProjects();
-  const currentProjects: Project[] = getCurrentProjects();
+  const [pastProjects, setPastProjects] = useState<Project[]>(getPastProjects());
+  const [currentProjects, setCurrentProjects] = useState<Project[]>(getCurrentProjects());
 
-  console.log("Past Projects: " + pastProjects);
+  const handleTabChange = (tab: Tab) => { 
+    console.log("Tab changed to: " + tab.id);
+
+    switch (tab.id) {
+      case "all":
+        setPastProjects(getPastProjects());
+        setCurrentProjects(getCurrentProjects());
+        break;
+      case "accessible-interaction-design":
+        setPastProjects(getPastProjects().filter((p) => p.skills.includes("Accessible Interaction Design")));
+        setCurrentProjects(getCurrentProjects().filter((p) => p.skills.includes("Accessible Interaction Design")));
+        break;
+      case "extended-reality":
+        setPastProjects(getPastProjects().filter((p) => p.skills.includes("Extended Reality")));
+        setCurrentProjects(getCurrentProjects().filter((p) => p.skills.includes("Extended Reality")));
+        break;
+      case "sonic-interaction-design":
+        setPastProjects(getPastProjects().filter((p) => p.skills.includes("Sonic Interaction Design")));
+        setCurrentProjects(getCurrentProjects().filter((p) => p.skills.includes("Sonic Interaction Design")));
+        break;
+      case "haptic-interfaces":
+        setPastProjects(getPastProjects().filter((p) => p.skills.includes("Haptic Interfaces")));
+        setCurrentProjects(getCurrentProjects().filter((p) => p.skills.includes("Haptic Interfaces")));
+        break;
+      case "participatory-design":
+        setPastProjects(getPastProjects().filter((p) => p.skills.includes("Participatory Design")));
+        setCurrentProjects(getCurrentProjects().filter((p) => p.skills.includes("Participatory Design")));
+        break;
+      case "multisensory-interactions":
+        setPastProjects(getPastProjects().filter((p) => p.skills.includes("Multisensory Interactions")));
+        setCurrentProjects(getCurrentProjects().filter((p) => p.skills.includes("Multisensory Interactions")));
+        break;
+      default:
+        setPastProjects(getPastProjects());
+        setCurrentProjects(getCurrentProjects());
+        break;
+    }
+  };
   
   return (
     <>
@@ -69,7 +108,9 @@ const ProjectsPage = () => {
             <h3 className="mt-4">
               Discover our current and past research projects.
             </h3>
-          </header>          
+          </header>   
+
+          <AnimatedTabs onTabChange={handleTabChange}/>       
           
           {/* Current Projects, if there are any */}
           {currentProjects.length > 0 && (
