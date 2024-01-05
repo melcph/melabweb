@@ -37,7 +37,7 @@ const HeroSection: React.FC = () => {
 
         {/* A paragraph explaining what the lab is */}
         <p className="text-center text-xl p-3 lg:text-2xl text-zinc-100">
-            We develop novel technologies that simulate and augment the human senses with a human centered approach. <br></br>
+            We develop novel technologies that simulate and augment the senses with a human centered approach. <br></br>
         </p>
         </div>
 

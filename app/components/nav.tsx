@@ -13,11 +13,11 @@ const Navigation: React.FC = () => {
   };
 
   return (
-    <nav className="fixed top-0 inset-x-0 w-full z-50 backdrop-blur border-b bg-zing-900/500 p-4 lg:flex lg:justify-between lg:items-center">
+    <nav className="fixed top-0 inset-x-0 w-full z-50 backdrop-blur border-b bg-zinc-900/50 dark:bg-zinc-900/500 p-4 lg:flex lg:justify-between lg:items-center">
       <div className="container mx-auto ">
         <div className="flex justify-between lg:flex-grow-0">
           <Link href="/" passHref>
-            <div className="flex items-center cursor-pointer dark:invert">
+            <div className="flex items-center cursor-pointer invert">
               <Image
                 src="/melabbw.png"
                 alt="Multisensory Experience Lab Logo"
@@ -37,28 +37,28 @@ const Navigation: React.FC = () => {
             {/*<div className="text-gray-900 dark:text-white font-bold text-2xl hover:text-blue-200">ME Lab</div>*/}
           </Link>
 
-          <div className="text-md hidden lg:flex lg:justify-end items-center text-gray-900 font-semibold dark:text-white">
+          <div className="text-md hidden lg:flex lg:justify-end items-center font-semibold text-white">
             <Link
               href="/projects"
-              className="block mt-4 lg:inline-block lg:mt-0 mr-4 hover:text-blue-200"
+              className="block mt-4 lg:inline-block lg:mt-0 mr-4 hover:text-slate-200"
             >
               Projects
             </Link>
             <Link
               href="/people"
-              className="block mt-4 lg:inline-block lg:mt-0 mr-4 hover:text-blue-200"
+              className="block mt-4 lg:inline-block lg:mt-0 mr-4 hover:text-slate-200"
             >
               People
             </Link>
             <Link
               href="/collaborations"
-              className="block mt-4 lg:inline-block lg:mt-0 mr-4 hover:text-blue-200"
+              className="block mt-4 lg:inline-block lg:mt-0 mr-4 hover:text-slate-200"
             >
               Collaborations
             </Link>
             <Link
               href="/contact"
-              className="block mt-4 lg:inline-block lg:mt-0 hover:text-blue-200"
+              className="block mt-4 lg:inline-block lg:mt-0 hover:text-slate-200"
             >
               Contact
             </Link>
@@ -67,7 +67,7 @@ const Navigation: React.FC = () => {
           <div className="block lg:hidden">
             <button
               onClick={toggleMenu}
-              className="dark:text-white focus:outline-none"
+              className="text-white focus:outline-none"
             >
               <svg
                 className="w-6 h-6"
@@ -95,7 +95,7 @@ const Navigation: React.FC = () => {
               transition={{ duration: 0.3 }}
               className="w-full flex-grow lg:flex lg:items-center lg:w-auto bg-zing-900/500 z-20 lg:bg-transparent lg:p-4"
             >
-              <div className="text-md lg:flex-grow lg:flex lg:justify-end text-gray-900 dark:text-white">
+              <div className="text-md lg:flex-grow lg:flex lg:justify-end text-white">
                 <Link
                   href="/projects"
                   className="block mt-4 lg:inline-block lg:mt-0 mr-4"

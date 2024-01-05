@@ -70,7 +70,7 @@ const MainSection: React.FC = () => {
 
   return (
     <>
-      <div ref={ref} className=" bg-opacity-70 bg-blue-300 dark:bg-gray-900 dark:text-white">
+      <div ref={ref} className=" dark:bg-opacity-20 dark:bg-black dark:text-white">
         <motion.div
           className="container mx-auto px-4 py-16"
           variants={animContainer}
