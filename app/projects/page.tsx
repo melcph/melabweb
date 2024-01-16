@@ -127,10 +127,6 @@ const ProjectsPage = () => {
               as health, rehabilitation, education, art and entertainment.
             </p>
             <p className="mt-4">
-              We are very interested in collaborating with other institutions
-              and companies, for example via the Danish industrial Ph.D. and
-              postdoc program. If you would like to collaborate, feel free to
-              get in touch.
               We are very interested in collaborating with other institutions and companies,
               for example through common research projects or industrial Ph.D. and postdoc program.
               If you would like to collaborate, feel free to <Link href="contact">get in touch</Link>.
