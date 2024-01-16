@@ -53,6 +53,13 @@ const publicSector = [
     iconAlt: "The Capital Region of Denmark Collaboration",
   },
   {
+    name: "National Museum of Denmark",
+    url: "https://en.natmus.dk/",
+    iconSrc: "/images/collaborations/natmus.jpg",
+    iconAlt: "National Museum of Denmark Collaboration",
+  },
+  /*
+  {
     name: "Rigshospitalet",
     url: "https://www.rigshospitalet.dk/",
     iconSrc: "/images/collaborations/Rigshospitalet.png",
@@ -65,18 +72,13 @@ const publicSector = [
     iconAlt: "Gentofte Hospital Collaboration",
   },
   {
-    name: "National Museum of Denmark",
-    url: "https://en.natmus.dk/",
-    iconSrc: "/images/collaborations/natmus.jpg",
-    iconAlt: "National Museum of Denmark Collaboration",
-  },
-  {
     name: "Frederiksberg Hospital",
     url: "https://www.frederiksberghospital.dk/",
     iconSrc: "/images/collaborations/FrederiksbergH.png",
     iconAlt: "Frederiksberg Hospital Collaboration",
   },
   // municipalities?
+  */
 ];
 
 const Collaborations = () => {
