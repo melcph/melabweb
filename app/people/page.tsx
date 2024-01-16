@@ -41,16 +41,16 @@ const people = [
     iconSrc: "/images/people/Doga.png",
   },
   {
+    name: "Emil R. Høeg",
+    role: "Postdoctoral Researcher",
+    url: "http://personprofil.aau.dk/136589",
+    iconSrc: "/images/people/Emil.png",
+  },
+  {
     name: "Razvan Paisa",
     role: "PhD Fellow",
     url: "http://personprofil.aau.dk/131866?lang=en",
     iconSrc: "/images/people/Razvan.png",
-  },
-  {
-    name: "Emil R. Høeg",
-    role: "PhD Fellow",
-    url: "http://personprofil.aau.dk/136589",
-    iconSrc: "/images/people/Emil.png",
   },
   {
     name: "Jesper Andersen",
