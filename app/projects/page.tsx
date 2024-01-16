@@ -7,6 +7,7 @@ import Navigation from "../components/nav";
 import { Project, allProjects } from 'contentlayer/generated';
 import AnimatedTabs, { Tab } from "../components/AnimatedTabs";
 import { useRouter, useSearchParams } from "next/navigation";
+import Link from "next/link";
 
 
 function getPastProjects(): Project[] {
@@ -130,6 +131,9 @@ const ProjectsPage = () => {
               and companies, for example via the Danish industrial Ph.D. and
               postdoc program. If you would like to collaborate, feel free to
               get in touch.
+              We are very interested in collaborating with other institutions and companies,
+              for example through common research projects or industrial Ph.D. and postdoc program.
+              If you would like to collaborate, feel free to <Link href="contact">get in touch</Link>.
             </p>
             <p className="mt-4">
               We are particularly interested in researching topics related to

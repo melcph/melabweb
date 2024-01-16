@@ -44,7 +44,7 @@ const CardSection: React.FC<CardSectionProps> = ({ cards }) => {
     <div className="border-opacity-10 border-black dark:bg-black dark:bg-opacity-60">
       <div className='container mx-auto px-4 py-20 h-1/3'>
         <h1 className="text-left text-lg font-semibold leading-8 text-gray-900 dark:text-white pb-5">
-          What do you want to know about us?
+          Learn more
         </h1>
         <div className='card'>
         <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-4">
