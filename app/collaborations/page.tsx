@@ -3,7 +3,18 @@ import CollaborationCard from "./collaborationCard";
 import Navigation from "../components/nav";
 import Footer from "../footer/footer";
 
-const academic = [
+// Define a type for the organization objects
+type Organization = {
+  name: string;
+  url: string;
+  iconSrc: string;
+  iconAlt: string;
+};
+
+
+// Define the organizations
+
+const academic: Organization[] = [
   {
     name: "Nordic SMC",
     url: "https://nordicsmc.create.aau.dk/",
@@ -24,7 +35,7 @@ const academic = [
   },
 ];
 
-const industrial = [
+const industrial: Organization[] = [
   {
     name: "Microsoft Research",
     url: "https://www.microsoft.com/en-us/research/",
@@ -45,7 +56,7 @@ const industrial = [
   },
 ];
 
-const publicSector = [
+const publicSector: Organization[] = [
   {
     name: "Region H",
     url: "https://www.regionh.dk/",
@@ -83,7 +94,7 @@ const publicSector = [
 
 
 // supporters
-const supporters = [
+const supporters: Organization[] = [
   {
     name: "Augustinus Fonden",
     url: "https://augustinusfonden.dk/",
@@ -135,6 +146,21 @@ const supporters = [
 
 ];
 
+// Create a reusable component for each section
+const Section = ({ title, organizations }: { title: string; organizations: Organization[] }) => (
+  <div>
+    <h3 className="text-center">{title}</h3>
+    <div className="px-8 grid grid-cols-2 lg:grid-cols-3 gap-8 justify-center mx-auto">
+      {organizations.map((org) => (
+        <CollaborationCard
+          key={org.name} // Assuming org.name is unique
+          {...org} // Spread the org object
+        />
+      ))}
+    </div>
+  </div>
+);
+
 const Collaborations = () => {
   return (
     <>
@@ -145,62 +171,12 @@ const Collaborations = () => {
             <h2 className="text-center text-xl font-semibold leading-8 text-gray-900 dark:text-white mb-4 border-b-2">
               We have collaborated with
             </h2>
-            <div>
-              <h3 className="text-center">Academic Institutions</h3>
-              <div className=" px-8 grid grid-cols-2 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center mx-auto ">
-                {academic.map((org, index) => (
-                  <CollaborationCard
-                    key={index}
-                    name={org.name}
-                    url={org.url}
-                    iconSrc={org.iconSrc}
-                    iconAlt={org.iconAlt}
-                  />
-                ))}
-              </div>
-            </div>
-            <div>
-              <h3 className="text-center">Industrial Partners</h3>
-              <div className="px-8 grid grid-cols-2 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center mx-auto ">
-                {industrial.map((org, index) => (
-                  <CollaborationCard
-                    key={index}
-                    name={org.name}
-                    url={org.url}
-                    iconSrc={org.iconSrc}
-                    iconAlt={org.iconAlt}
-                  />
-                ))}
-              </div>
-            </div>
-            <div>
-              <h3 className="text-center">Public Sector</h3>
-              <div className="px-8 grid grid-cols-2 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center mx-auto ">
-                {publicSector.map((org, index) => (
-                  <CollaborationCard
-                    key={index}
-                    name={org.name}
-                    url={org.url}
-                    iconSrc={org.iconSrc}
-                    iconAlt={org.iconAlt}
-                  />
-                ))}
-              </div>
-            </div>
-            <div>
-              <h3 className="text-center">With the support of</h3>
-              <div className="px-8 grid grid-cols-2 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center mx-auto ">
-                {supporters.map((org, index) => (
-                  <CollaborationCard
-                    key={index}
-                    name={org.name}
-                    url={org.url}
-                    iconSrc={org.iconSrc}
-                    iconAlt={org.iconAlt}
-                  />
-                ))}
-              </div>
-            </div>
+            
+            <Section title="Academic Institutions" organizations={academic} />
+            <Section title="Industrial Partners" organizations={industrial} />
+            <Section title="Public Sector" organizations={publicSector} />
+            <Section title="With the support of" organizations={supporters} />
+
           </div>
         </div>
       </div>
