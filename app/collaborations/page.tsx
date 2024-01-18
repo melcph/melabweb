@@ -78,7 +78,61 @@ const publicSector = [
     iconAlt: "Frederiksberg Hospital Collaboration",
   },
   // municipalities?
-  */
+  */ 
+];
+
+
+// supporters
+const supporters = [
+  {
+    name: "Augustinus Fonden",
+    url: "https://augustinusfonden.dk/",
+    iconSrc: "/images/collaborations/supporters/AugustinusFonden.png",
+    iconAlt: "Augustinus Fonden",
+  },
+  {
+    name: "Erasmus+",
+    url: "https://erasmus-plus.ec.europa.eu/",
+    iconSrc: "/images/collaborations/supporters/Erasmus.png",
+    iconAlt: "Erasmus+",
+  },
+  {
+    name: "GN Foundation",
+    url: "https://gnfoundation.dk/",
+    iconSrc: "/images/collaborations/supporters/GNFoundation.jpg",
+    iconAlt: "GN Foundation",
+  },
+  {
+    name: "Innovation Fund Denmark",
+    url: "https://gnfoundation.dk/",
+    iconSrc: "/images/collaborations/supporters/InnovationFundDenmark.png",
+    iconAlt: "Innovation Fund Denmark",
+  },
+  {
+    name: "Marie Curie Actions",
+    url: "https://marie-sklodowska-curie-actions.ec.europa.eu/",
+    iconSrc: "/images/collaborations/supporters/MarieCurieActions.jpg",
+    iconAlt: "Marie Curie Actions",
+  },
+  {
+    name: "NordForsk",
+    url: "https://www.nordforsk.org/",
+    iconSrc: "/images/collaborations/supporters/NordForsk.jpg",
+    iconAlt: "NordForsk",
+  },
+  {
+    name: "Velux Foundations",
+    url: "https://veluxfoundations.dk/en",
+    iconSrc: "/images/collaborations/supporters/VeluxFoundations.png",
+    iconAlt: "Velux Foundations",
+  },
+  {
+    name: "Velux Stiftung",
+    url: "https://veluxstiftung.ch/",
+    iconSrc: "/images/collaborations/supporters/VeluxStiftung.png",
+    iconAlt: "Velux Stiftung",
+  },
+
 ];
 
 const Collaborations = () => {
@@ -123,6 +177,20 @@ const Collaborations = () => {
               <h3 className="text-center">Public Sector</h3>
               <div className="px-8 grid grid-cols-2 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center mx-auto ">
                 {publicSector.map((org, index) => (
+                  <CollaborationCard
+                    key={index}
+                    name={org.name}
+                    url={org.url}
+                    iconSrc={org.iconSrc}
+                    iconAlt={org.iconAlt}
+                  />
+                ))}
+              </div>
+            </div>
+            <div>
+              <h3 className="text-center">With the support of</h3>
+              <div className="px-8 grid grid-cols-2 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center mx-auto ">
+                {supporters.map((org, index) => (
                   <CollaborationCard
                     key={index}
                     name={org.name}
