@@ -11,7 +11,6 @@ type Organization = {
   iconAlt: string;
 };
 
-
 // Define the organizations
 
 const academic: Organization[] = [
@@ -89,9 +88,8 @@ const publicSector: Organization[] = [
     iconAlt: "Frederiksberg Hospital Collaboration",
   },
   // municipalities?
-  */ 
+  */
 ];
-
 
 // supporters
 const supporters: Organization[] = [
@@ -143,11 +141,16 @@ const supporters: Organization[] = [
     iconSrc: "/images/collaborations/supporters/VeluxStiftung.png",
     iconAlt: "Velux Stiftung",
   },
-
 ];
 
 // Create a reusable component for each section
-const Section = ({ title, organizations }: { title: string; organizations: Organization[] }) => (
+const Section = ({
+  title,
+  organizations,
+}: {
+  title: string;
+  organizations: Organization[];
+}) => (
   <div>
     <h3 className="text-center">{title}</h3>
     <div className="px-8 grid grid-cols-2 lg:grid-cols-3 gap-8 justify-center mx-auto">
@@ -165,18 +168,17 @@ const Collaborations = () => {
   return (
     <>
       <Navigation />
-      <div className=" bg-sky-200 bg-opacity-30 dark:bg-opacity-20 dark:bg-black">
+      <div className=" bg-opacity-30 dark:bg-opacity-20 dark:bg-black">
         <div className="max-w-7xl mx-auto flex justify-center">
           <div className="py-32 prose prose-img:rounded-xl lg:prose-lg dark:text-white dark:prose-headings:text-white dark:prose-a:text-white ">
             <h2 className="text-center text-xl font-semibold leading-8 text-gray-900 dark:text-white mb-4 border-b-2">
               We have collaborated with
             </h2>
-            
+
             <Section title="Academic Institutions" organizations={academic} />
             <Section title="Industrial Partners" organizations={industrial} />
             <Section title="Public Sector" organizations={publicSector} />
             <Section title="With the support of" organizations={supporters} />
-
           </div>
         </div>
       </div>
