@@ -24,13 +24,13 @@ const people = [
   },
   {
     name: "Lone Percy-Smith",
-    role: "Associate Professor",
+    role: "Adjunkt Professor",
     url: "https://research.regionh.dk/en/persons/lone-marianne-percy-smith",
     iconSrc: "/images/people/Lone.png",
   },
   {
     name: "Ali Adjorlu",
-    role: "Associate Professor",
+    role: "Assistant Professor",
     url: "https://vbn.aau.dk/en/persons/126473",
     iconSrc: "/images/people/Ali.png",
   },
