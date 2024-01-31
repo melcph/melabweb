@@ -8,7 +8,7 @@ const people = [
     name: "Stefania Serafin",
     role: "Professor & Lab co-director",
     url: "http://personprofil.aau.dk/107881?lang=en#",
-    iconSrc: "/images/people/Stefania.png",
+    iconSrc: "/images/people/Stefania.jpg",
   },
   {
     name: "Rolf Nordahl",

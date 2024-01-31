@@ -93,7 +93,7 @@ const MainSection: React.FC = () => {
               musical and cultural legacies.
             </p>
             <p>
-              Collaborating with hospitals, municipalities, and museums, our
+              Collaborating with hospitals, municipalities, museums, and industrial partners, our
               designs are tailored for real-world impact.
             </p>
           </motion.div>
