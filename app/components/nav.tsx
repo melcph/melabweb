@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
+import ThemeImage from "./theme-image";
 
 const Navigation: React.FC = () => {
   const [isOpen, setIsOpen] = useState<boolean>(false);
@@ -17,22 +18,43 @@ const Navigation: React.FC = () => {
       <div className="container mx-auto ">
         <div className="flex justify-between lg:flex-grow-0">
           <Link href="/" passHref>
-            <div className="flex items-center cursor-pointer invert">
-              <Image
-                src="/melabbw.png"
-                alt="Multisensory Experience Lab Logo"
-                width={180/3}
-                height={180/3}
-                priority
-              />
+            <div className="flex items-center cursor-pointer">
+              <div className="invert"> 
+                <Image
+                  src="/melabbw.png"
+                  alt="Multisensory Experience Lab Logo"
+                  width={180/3}
+                  height={180/3}
+                  priority
+                />
+                {/*
+                <Image 
+                className="ml-6"
+                  src="/melabtext.png"
+                  alt="Multisensory Experience Lab Logo"
+                  width={180}
+                  height={180}
+                  priority
+                />
+                */}
+              </div>
               <Image 
                className="ml-6"
-                src="/melabtext.png"
-                alt="Multisensory Experience Lab Logo"
-                width={180}
-                height={180}
+                src="/aaucph_white_simple.png"
+                alt="Aalborg University Copenhagen Logo"
+                width={100*0.5}
+                height={24*0.5}
                 priority
               />
+              {/* 
+              <ThemeImage
+                alt={"Aalborg University Copenhagen Logo"}
+                srcLight={"/aaucph.png"}
+                srcDark={"/aaucph_white.png"}
+                width={100 * 0.75}
+                height={24 * 0.75}
+              />
+              */}
             </div>
             {/*<div className="text-gray-900 dark:text-white font-bold text-2xl hover:text-blue-200">ME Lab</div>*/}
           </Link>

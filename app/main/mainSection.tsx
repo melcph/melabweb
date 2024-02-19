@@ -88,7 +88,7 @@ const MainSection: React.FC = () => {
               , we pioneer technologies that augment and elevate human senses.
             </p>
             <p className="mb-4">
-              Our innovations empower diverse communities, from aiding those
+              Our innovations empower diverse communities, from aiding individuals
               with physical or mental challenges to preserving and amplifying
               musical and cultural legacies.
             </p>
