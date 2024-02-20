@@ -35,6 +35,12 @@ const people = [
     iconSrc: "/images/people/Ali.png",
   },
   {
+    name: "Georgios Triantafyllidis",
+    role: "Assistant Professor",
+    url: "https://vbn.aau.dk/da/persons/127463",
+    iconSrc: "/images/people/Georgios.jpg",
+  },
+  {
     name: "Doga Cavdir",
     role: "Postdoctoral researcher",
     url: "https://www.dogacavdir.com/",
