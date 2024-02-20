@@ -23,6 +23,12 @@ const people = [
     iconSrc: "/images/people/Cumhur.png",
   },
   {
+    name: "Georgios Triantafyllidis",
+    role: "Associate Professor",
+    url: "https://vbn.aau.dk/da/persons/127463",
+    iconSrc: "/images/people/Georgios.jpg",
+  },
+  {
     name: "Lone Percy-Smith",
     role: "Adjunkt Professor",
     url: "https://research.regionh.dk/en/persons/lone-marianne-percy-smith",
@@ -33,12 +39,6 @@ const people = [
     role: "Assistant Professor",
     url: "https://vbn.aau.dk/en/persons/126473",
     iconSrc: "/images/people/Ali.png",
-  },
-  {
-    name: "Georgios Triantafyllidis",
-    role: "Assistant Professor",
-    url: "https://vbn.aau.dk/da/persons/127463",
-    iconSrc: "/images/people/Georgios.jpg",
   },
   {
     name: "Doga Cavdir",
