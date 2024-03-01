@@ -41,6 +41,12 @@ const people = [
     iconSrc: "/images/people/Ali.png",
   },
   {
+    name: "Carlos Díaz",
+    role: "Assistant Professor",
+    url: "https://vbn.aau.dk/da/persons/carlos-mauricio-d%C3%ADaz-nissen",
+    iconSrc: "/images/people/Carlos.jpg",
+  },
+  {
     name: "Doga Cavdir",
     role: "Postdoctoral researcher",
     url: "https://www.dogacavdir.com/",
