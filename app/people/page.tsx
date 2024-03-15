@@ -148,6 +148,12 @@ const people = [
     url: "https://dk.linkedin.com/in/emil-linddahl-christensen-4343701a3",
     iconSrc: "/images/people/Emil_lc.jpg",
   },
+  {
+    name: "Naoki Kameyama",
+    role: "Intern",
+    url: "https://www.linkedin.com/in/mtkame/",
+    iconSrc: "/images/people/Naoki.jpg",
+  },
 ];
 
 const People = () => {
