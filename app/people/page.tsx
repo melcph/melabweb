@@ -89,18 +89,6 @@ const people = [
     iconSrc: "/images/people/Francesco_Ganis.png",
   },
   {
-    name: "Daniel Reipur",
-    role: "Research Assistant",
-    url: "https://www.linkedin.com/in/daniel-reipur/",
-    iconSrc: "/images/people/Daniel.png",
-  },
-  {
-    name: "Lasse Embøl",
-    role: "Research Assistant",
-    url: "https://www.linkedin.com/in/emboel/",
-    iconSrc: "/images/people/Lasse.png",
-  },
-  {
     name: "Mels Jagt",
     role: "Research Assistant",
     url: "http://www.linkedin.com/in/mels-jagt-81a4301a6",
@@ -154,6 +142,12 @@ const people = [
     url: "https://www.linkedin.com/in/mtkame/",
     iconSrc: "/images/people/Naoki.jpg",
   },
+  {
+    name: "Elyas Tigre",
+    role: "Intern",
+    url: "https://fr.linkedin.com/in/elyastigre/",
+    iconSrc: "/images/people/elyas.jfif",
+  },
 ];
 
 const People = () => {
@@ -193,6 +187,7 @@ const People = () => {
             <li><a href="https://www.linkedin.com/in/camilla-jaller/?originalSubdomain=dk" target="_blank">Camilla Jaller</a> (PhD student)</li>
             <li><a href="https://www.linkedin.com/in/carl-hutters-425bb0195/" target="_blank">Carl Hutters</a> (research assistant)</li>
             <li><a href="https://www.linkedin.com/in/cherelle-connor-88698594/" target="_blank">Cherelle Connor</a> (visiting researcher)</li>
+            <li><a href="https://www.linkedin.com/in/daniel-reipur/" target="_blank">Daniel Reipur</a> (research assistant)</li>
             <li><a href="https://www.linkedin.com/in/eduardo-magalhaes-6430a538/" target="_blank">Eduaro Magalhaes</a> (visiting researcher)</li>
             <li><a href="https://www.linkedin.com/in/elishaanneteo/?originalSubdomain=dk" target="_blank">Elisha Anne Teo</a> (research assistant)</li>
             <li><a href="https://www.linkedin.com/in/erik-sikstrom/" target="_blank">Erik Sikström</a> (PhD student)</li>
@@ -202,6 +197,7 @@ const People = () => {
             <li><a href="https://www.linkedin.com/in/justyna-maculewicz/" target="_blank">Justyna Maculewicz</a> (PhD student and postdoctoral researcher)</li>
             <li><a href="https://www.linkedin.com/in/kevin-baars-1aa622132/?originalSubdomain=dk" target="_blank">Kevin Baars</a> (intern)</li>
             <li><a href="https://www.linkedin.com/in/larskoreska/?originalSubdomain=dk" target="_blank">Lars Koreska Andersen</a> (research assistant)</li>
+            <li><a href="https://www.linkedin.com/in/emboel/" target="_blank">Lasse Embøl</a> (research assistant)</li>
             <li><a href="https://www.linkedin.com/in/linneapedersen/" target="_blank">Linnea Pedersen</a> (intern)</li>
             <li><a href="https://www.linkedin.com/in/luca-turchet-06b92a14/" target="_blank">Luca Turchet</a> (PhD student)</li>
             <li><a href="http://personprofil.aau.dk/137890" target="_blank">Lui Thomsen</a> (PhD student)</li>
@@ -211,7 +207,7 @@ const People = () => {
             <li><a href="https://www.linkedin.com/in/murielalgayresphd" target="_blank">Muriel G. Algayres</a> (PhD student)</li>
             <li><a href="https://www.linkedin.com/in/nathaly-belen94/" target="_blank">Nathaly Betancourt</a> (visiting researcher)</li>
             <li><a href="https://www.linkedin.com/in/nicky-robert-toma-2aa1351a9/?originalSubdomain=dk" target="_blank">Nicky Robert Toma</a> (intern)</li>
-            <li><a href="https://melcph.create.aau.dk/people/www.linkedin.com/in/nielschrnilsson" target="_blank">Niels Christian Nilsson</a> (associate professor)</li>
+            <li><a href="https://www.linkedin.com/in/nielschrnilsson" target="_blank">Niels Christian Nilsson</a> (associate professor)</li>
             <li><a href="https://www.linkedin.com/in/nikolaj-andersson-924a8913b/" target="_blank">Nikolaj Andersson</a> (research assistant)</li>
             <li><a href="https://www.linkedin.com/in/nicklas-bsa/?originalSubdomain=dk" target="_blank">Nicklas Bundgaard Stavad Andersen</a> (research assistant)</li>
             <li><a href="https://www.linkedin.com/in/nolan-lem-a9b87194" target="_blank">Nolan Lem </a> (visiting researcher)</li>
