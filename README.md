@@ -1,10 +1,19 @@
+I've written this Readme as a guide for showing you how to modify the content of the ME lab's website directly using GitHub.
+
+> **_NOTE:_** To modify it, you need to be a part of the `webdevs` team in Me labs' GitHub organization account. The website is hosted in Vercel. Only the admin can push content to the production version of the website. Therefore, if you want to change anything in the website, make a new branch, add your content to it, and lastly make a pull request. The admin (at the moment (August 2024) it is me: Christian Tsalidis) shall be the one to approve it or decline it. In Vercel, there is a limit of 100 GB of available free bandwidth, therefore it is important to try to keep media as optimized as possible. I created an embedded video component for adding YouTube videos in MDX files, allowing us to save bandwidth from videos.
+
+
+## Questions
+
+If you have any questions, you can create a new issue in the GitHub repository, or you can just ask me directly: Christian Tsalidis (@c-tsalidis) at cvtdz@create.aau.dk
+
 ## Add a new project
 
 You can use this markdown file in .mdx format (nameOfFile.mdx).
 If the project is still currently being worked on, you can remove the "finished" variable in the metadata, or set it to false.
 As for the skills, select at least one of them that is associated with your project.
 
-```
+```md
 ---
 title: Some title here
 description: A short description of the project here
@@ -52,7 +61,7 @@ To add an image to your project, use the `MdxImage` component. It also supports 
 
 To add an image gallery, use the `MdxImageGallery` component. Here is an example:
 
-```
+```mdx
 <MdxImageGallery 
   images={[
     {src: '/images/projects/image1.png', alt: 'Description of image 1'},
@@ -109,9 +118,82 @@ If you want to contribute by adding your content directly from the GitHub websit
 
 5. Reviewer approves or declines pull request
 
-## Questions
 
-If you have any questions, you can create a new issue in the GitHub repository, or you can just ask me directly: Christian Tsalidis at cvtdz@create.aau.dk
+## Project Members Management
+
+This guide explains how to update the list of current and former members in your project. The data for members is managed in two files:
+
+- `app/project/people/CurrentMembers.tsx`
+- `app/project/people/FormerMembers.tsx`
+
+Images of the people should be placed in the `public/images/people/` directory.
+
+### Updating Current Members
+
+To update the list of current members, follow these steps:
+
+1. Open the `app/project/people/CurrentMembers.tsx` file.
+2. Locate the `people` array.
+3. Add, remove, or update the objects within this array to reflect the current members.
+
+#### Example
+
+Here is an example of how to add a new current member:
+
+```tsx
+const people = [
+  {
+    name: "New Member Name",
+    role: "New Member Role",
+    url: "http://newmemberwebsite.com",
+    iconSrc: "/images/people/NewMember.jpg",
+  },
+  // Existing members...
+];
+```
+
+#### Adding an Image
+1. Save the image of the new member in the `public/images/people/` directory.
+2. Update the `iconSrc` field in the people array with the path to the new image.
+
+### Updating Former Members
+To update the list of former members, follow these steps:
+
+1. Open the app/project/people/FormerMembers.tsx file.
+2. Locate the formerMembers array.
+3. Add, remove, or update the objects within this array to reflect the former members. The list will automatically be sorted alphabetically by name.
+
+#### Example
+Here is an example of how to add a new former member:
+
+```tsx
+const formerMembers: FormerMember[] = [
+  {
+    name: "New Former Member Name",
+    role: "New Former Member Role",
+    url: "http://newformermemberwebsite.com",
+  },
+  // Existing former members...
+];
+```
+
+> **_NOTE:_** There is no need to add an image for former members, as the list only displays their name, role, and a link to their profile.
+
+### Folder Structure
+Your folder structure should look like this:
+
+```
+/app/project/people
+  - ...
+  - CurrentMembers.tsx
+  - FormerMembers.tsx
+/public/images/people
+  - NewMember.jpg
+  - ExistingMember1.png
+  - ExistingMember2.jpg
+  - ...
+
+```
 
 ---
 
