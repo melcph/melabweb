@@ -1,4 +1,4 @@
-import { Project, allProjects } from "contentlayer/generated";
+import * as generated from "contentlayer/generated";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { useMDXComponent } from "next-contentlayer/hooks";
@@ -8,10 +8,16 @@ import Navigation from "@/app/components/nav";
 import Footer from "@/app/footer/footer";
 import ProjectCard from "../ProjectCard";
 
+import dynamic from 'next/dynamic';
+
+const MdxVideoComponent = dynamic(() => import('@/app/components/VideoComponent'), { ssr: false });
+const MdxImage = dynamic(() => import('@/app/components/Image'), { ssr: false });
+const MdxExternalLink = dynamic(() => import('@/app/components/ExternalLink'), { ssr: false });
+
 // Gets the post for the current page slug
 // Renders the 404 page if the post does not exist. See https://beta.nextjs.org/docs/api-reference/notfound
-function getProject(slug: string): Project {
-  const project = allProjects.find((p) => p.slug === slug);
+function getProject(slug: string): generated.Project {
+  const project = generated.allProjects.find((p) => p.slug === slug);
   // console.log("This is the slug: " + slug);
   if (!project) notFound();
   return project;
@@ -20,7 +26,7 @@ function getProject(slug: string): Project {
 // Statically generates all post pages
 // See https://beta.nextjs.org/docs/api-reference/generate-static-params
 export function generateStaticParams() {
-  return allProjects.map((project) => ({ slug: project.slug }));
+  return generated.allProjects.map((project) => ({ slug: project.slug }));
 }
 
 // Generates page metadata for the current post
@@ -53,14 +59,14 @@ function arrayUnion(a: string[], b: string[]) {
 }
 
 
-function getRelatedProjects(project: Project): Project[] { 
+function getRelatedProjects(project: generated.Project): generated.Project[] { 
   const rankings: { [key: number]: { index: number, score: number }[] } = {};
 
   // console.log("All Projects: " + allProjects);
 
-  allProjects.forEach((project, index) => {
+  generated.allProjects.forEach((project, index) => {
     // console.log("Project: " + project.skills);
-    const scores = allProjects.map((otherProject, otherIndex ) => ({
+    const scores = generated.allProjects.map((otherProject, otherIndex ) => ({
       index: otherIndex,
       score: jaccardIndex(project.skills, otherProject.skills),
     })).filter(({ index: otherIndex }) => otherIndex !== index); // exclude the current project itself
@@ -84,10 +90,10 @@ function getRelatedProjects(project: Project): Project[] {
   */
 
   // get the raking for the current project
-  const currentProjectRanking = rankings[allProjects.indexOf(project)];
+  const currentProjectRanking = rankings[generated.allProjects.indexOf(project)];
 
   // related projects are the top 3 projects with the highest scores
-  const relatedProjects: Project[] = currentProjectRanking.slice(0, 3).map(({ index }) => allProjects[index]);
+  const relatedProjects: generated.Project[] = currentProjectRanking.slice(0, 3).map(({ index }) => generated.allProjects[index]);
 
   /*
   console.log("current ranking: " + currentProjectRanking.map(({ score }) => score));
@@ -103,13 +109,13 @@ function getRelatedProjects(project: Project): Project[] {
 }
 
 // Add your custom React components here to use them in your MDX files
-const mdxComponents: MDXComponents = {};
+const mdxComponents: MDXComponents = { MdxVideoComponent, MdxImage, MdxExternalLink };
 
 export default function Project({ params }: { params: { slug: string } }) {
   const project = getProject(params.slug);
   const MDXContent = useMDXComponent(project.body.code);
 
-  const relatedProjects: Project[] = getRelatedProjects(project);
+  const relatedProjects: generated.Project[] = getRelatedProjects(project);
 
   return (
     <>
