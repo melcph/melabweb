@@ -53,7 +53,7 @@ video services).
 #### Adding an image
 To add an image to your project, use the `MdxImage` component. It also supports `gif` format. Here is an example:
 
-```
+```mdx
 <MdxImage src="/images/projects/path_to_image.png" alt="Description of image" width={600} height={400} />
 ```
 
@@ -75,7 +75,7 @@ To add an image gallery, use the `MdxImageGallery` component. Here is an example
 
 To add an external link, use the `MdxExternalLink` component. Here is an example:
 
-```
+```mdx
 <MdxExternalLink href="https://example.com" openInNewTab>Link Text</MdxExternalLink>
 ```
 
@@ -83,7 +83,7 @@ To add an external link, use the `MdxExternalLink` component. Here is an example
 
 To add a video, use the `MdxVideoComponent` component. Here is an example:
 
-```
+```mdx
 <MdxVideoComponent src="https://youtu.be/example_video" controls={false} autoPlay loop />
 ```
 
@@ -152,7 +152,7 @@ const people = [
 ];
 ```
 
-#### Adding an Image
+#### Adding an Image for the member
 1. Save the image of the new member in the `public/images/people/` directory.
 2. Update the `iconSrc` field in the people array with the path to the new image.
 
@@ -194,6 +194,108 @@ Your folder structure should look like this:
   - ...
 
 ```
+
+
+## Updating Collaboration Data
+
+To update the collaboration data, follow these steps:
+
+### 1. Update Existing Organizations
+
+If you need to update an existing organization, modify the relevant entry in the `organizations.tsx` file located at `app/collaborations/organizations.tsx`.
+
+```tsx
+// Example: Update the URL of an existing organization
+export const academic: Organization[] = [
+  {
+    name: "Nordic SMC",
+    url: "https://newurl.example.com/", // Updated URL
+    iconSrc: "/images/collaborations/nordicsmc.png",
+    iconAlt: "Nordic SMC Collaboration",
+  },
+  // ... other organizations
+];
+```
+
+### 2. Add a New Organization
+To add a new organization, insert a new entry into the relevant section array in `organizations.tsx`. Also, add the organization's image to the `public/images/collaborations/` directory.
+
+```tsx
+// Example: Add a new organization to the academic section
+export const academic: Organization[] = [
+  {
+    name: "New Academic Organization",
+    url: "https://newacademic.example.com/",
+    iconSrc: "/images/collaborations/example_1.png", // Ensure this image exists in the public/images/collaborations directory
+    iconAlt: "New Academic Organization Collaboration",
+  },
+  // ... other organizations
+];
+
+```
+Make sure to upload the organization's logo image to the following path:
+
+- `public/images/collaborations/example_1.png`
+
+### 3. Remove an organization
+To remove an organization, simply delete the relevant entry from the array in `organizations.tsx`.
+
+```tsx
+// Example: Remove an organization from the academic section
+export const academic: Organization[] = [
+  // Removed the specific organization entry
+  // ... remaining organizations
+];
+```
+
+
+### 4. Create a New Section
+To create a new section, define a new array for the organizations in the `organizations.tsx` file and add it to the sections array. Also, add the organization's image to the appropriate directory.
+
+```tsx
+// Example: Create a new section for governmental organizations
+export const governmental: Organization[] = [
+  {
+    name: "New Governmental Organization",
+    url: "https://newgovernmental.example.com/",
+    iconSrc: "/images/collaborations/governmental/example_3.png", // Ensure this image exists in the public/images/collaborations/governmental directory
+    iconAlt: "New Governmental Organization Collaboration",
+  },
+  // ... other organizations
+];
+
+export const sections = [
+  { title: "Academic Institutions", organizations: academic },
+  { title: "Industrial Partners", organizations: industrial },
+  { title: "Public Sector", organizations: publicSector },
+  { title: "With the support of", organizations: supporters },
+  { title: "Governmental Organizations", organizations: governmental }, // Add the new section here
+];
+
+```
+
+Make sure to upload the organization's logo image to the following path:
+
+- `public/images/collaborations/governmental/example_3.png`
+
+### Example Directory Structure
+
+```
+app/
+  collaborations/
+    organizations.tsx
+    ...
+public/
+  images/
+    collaborations/
+      example_1.png
+      supporters/
+        example_2.png
+      governmental/
+        example_3.png
+
+```
+
 
 ---
 
