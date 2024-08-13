@@ -16,7 +16,7 @@ const MainSection: React.FC = () => {
     },
     {
       title: "People",
-      description: "Curious about who we are, and get to know us!",
+      description: "Curious about who we are? Get to know us!",
       link: "/people",
     },
     {

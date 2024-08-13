@@ -89,6 +89,15 @@ const Footer = () => {
                 {additionalLink.text}
               </a>
             ))}
+            <li>
+              <a
+                href="https://forms.gle/CrPRraBQXVdDcVS9A"
+                target="_blank"
+                className="text-sm hover:text-blue-600 dark:hover:text-blue-400 transition duration-300 block"
+              >
+                Booking
+              </a>
+            </li>
           </ul>
         </div>
             <p className=" mt-10 p-3 text-xs">We are a research group based at Aalborg University Copenhagen, <br></br> Department of Architecture, Design and Media Technology.</p>
