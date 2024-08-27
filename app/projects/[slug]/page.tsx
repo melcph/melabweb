@@ -15,7 +15,7 @@ const MdxVideoComponent = dynamic(() => import('@/app/components/VideoComponent'
 const MdxImage = dynamic(() => import('@/app/components/Image'), { ssr: false });
 const MdxExternalLink = dynamic(() => import('@/app/components/ExternalLink'), { ssr: false });
 const MdxImageGallery = dynamic(() => import('@/app/components/ImageGallery'), { ssr: false });
-
+const MdxVideo = dynamic(() => import('@/app/components/Video'), { ssr: false });
 
 // Gets the post for the current page slug
 // Renders the 404 page if the post does not exist. See https://beta.nextjs.org/docs/api-reference/notfound
@@ -86,7 +86,7 @@ function getRelatedProjects(project: generated.Project): generated.Project[] {
 }
 
 // Add your custom React components here to use them in your MDX files
-const mdxComponents: MDXComponents = { MdxVideoComponent, MdxImage, MdxExternalLink, MdxImageGallery };
+const mdxComponents: MDXComponents = { MdxVideoComponent, MdxImage, MdxExternalLink, MdxImageGallery, MdxVideo };
 
 export default function Project({ params }: { params: { slug: string } }) {
   const project = getProject(params.slug);

@@ -9,6 +9,7 @@ skills:
     - Sonic Interaction Design
 ---
 
+import { getProjectImageUrl } from '@/utils/urlHelpers';
 
 HoloBand is a clinical tool for audiovisual music perception training in augmented reality (AR) using the Hololens 2 for the hard-of-hearing (HoH). 
 
@@ -18,7 +19,7 @@ It consists of two interfaces: a spatial environment in AR for the HoH user and 
 
 We adopt a participatory exploratory research approach to investigate novel ways of conducting timbre discrimination, audio localization, and pitch recognition. HoloBand is evaluated using a focus group with SLPs (n=6) and interpreted through inductive thematic analysis.
 
-<MdxImage src="/images/projects/holoband/HolobandFinal.png" alt="HoloBand" width={600} height={400} />
+<MdxImage src={getProjectImageUrl("holoband/HolobandFinal.png")} alt="HoloBand" width={600} height={400} />
 
 Hololens 2 shows relevant contextual, visual capabilities to enhance music perception training. However, a closer integration into the clinical workflow and a task-oriented approach is necessary to bring real-life scenarios to the clinical setting.
 

@@ -7,6 +7,7 @@ import {
   FaYoutube
 } from "react-icons/fa";
 import ThemeImage from "../components/theme-image";
+import { getLogoUrl } from "@/utils/urlHelpers";
 
 // define the social media links and icons here
 const socialMediaIcons = [
@@ -73,8 +74,8 @@ const Footer = () => {
 
           <ThemeImage
             alt={"Aalborg University Copenhagen Logo"}
-            srcLight={"/aaucph.png"}
-            srcDark={"/aaucph_white.png"}
+            srcLight={getLogoUrl("aaucph.png")}
+            srcDark={getLogoUrl("aaucph_white.png")}
             width={100 * 0.75}
             height={24 * 0.75}
           />

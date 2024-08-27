@@ -7,6 +7,8 @@ skills:
   - Sonic Interaction Design
 ---
 
+import { getProjectImageUrl } from '@/utils/urlHelpers';
+
 ## Sound Mind
 The term "*Sound Mind*" was first coined by Nina Kraus to capture the intricate relationship between both "*sound*" and the "*mind*", as she describes:
 
@@ -32,5 +34,6 @@ This project leverages the technique of FFR while integrating the vibro-tactile 
 
 ## Demonstration
 The animation below displays the FFR to a 40-ms /*da*/ consonant vowel stimulus. The signal of interest is on the order of nanovolts, and to average out the noise many trials have to be collected. Hence, the trial counter for both animations indicate how many trials have been collected and averaged successively.
-<MdxImage src="/images/projects/animation_sound_mind.gif" alt="Animation of the FFR over successive trials" width={725} height={500} />
+<MdxVideo src={getProjectImageUrl("sound-mind/animation_sound_mind.mp4")} controls={false} autoPlay loop alt="Animation of the FFR over successive trials"/>
+
 The animation on the left displays the temporal domain. Subsequently, the Fast Fourier Transform is taken over the [19.5 ms-44.2 ms] time window which is displayed on the right side accordingly.
