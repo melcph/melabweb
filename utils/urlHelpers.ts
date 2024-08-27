@@ -10,6 +10,18 @@ export function getImageUrl(imagePath: string): string {
   return `${ASSET_BASE_URL}/images/${imagePath}`;
 }
 
+export function getLogoUrl(imagePath: string): string {
+  return `${ASSET_BASE_URL}/images/logos/${imagePath}`;
+}
+
+export function getCollaborationImageUrl(imagePath: string): string {
+    return `${ASSET_BASE_URL}/images/collaborations/${imagePath}`;
+}
+
+export function getPeopleImageUrl(imagePath: string): string {
+  return `${ASSET_BASE_URL}/images/people/${imagePath}`;
+}
+
 export function getProjectImageUrl(imagePath: string): string {
   return `${ASSET_BASE_URL}/images/projects/${imagePath}`;
 }

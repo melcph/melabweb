@@ -3,7 +3,7 @@ import React, { useRef } from "react";
 import Image from "next/image";
 import { motion, useInView } from "framer-motion";
 
-interface PersonCardProps {
+export interface PersonCardProps {
   name: string;
   role: string;
   url: string;
