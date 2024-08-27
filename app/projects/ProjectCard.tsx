@@ -2,6 +2,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Project } from 'contentlayer/generated'
+import { getProjectImageUrl } from '@/utils/urlHelpers';
 
 
 const ProjectCard = ({ project, comesFromRelatedProjects }: { project: Project, comesFromRelatedProjects: boolean }) => {
@@ -16,7 +17,7 @@ const ProjectCard = ({ project, comesFromRelatedProjects }: { project: Project, 
         {/* Image Section */}
         <div className="relative h-40 md:h-60 lg:h-96 group-hover:scale-105 transition-transform duration-300">
           <Image
-            src={project.imageUrl}
+            src={getProjectImageUrl(project.imageUrl)}
             alt={project.title}
             fill={true}
             style={{objectFit: "cover"}}

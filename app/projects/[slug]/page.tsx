@@ -9,6 +9,7 @@ import Footer from "@/app/footer/footer";
 import ProjectCard from "../ProjectCard";
 
 import dynamic from 'next/dynamic';
+import { getProjectImageUrl } from "@/utils/urlHelpers";
 
 const MdxVideoComponent = dynamic(() => import('@/app/components/VideoComponent'), { ssr: false });
 const MdxImage = dynamic(() => import('@/app/components/Image'), { ssr: false });
@@ -20,7 +21,6 @@ const MdxImageGallery = dynamic(() => import('@/app/components/ImageGallery'), {
 // Renders the 404 page if the post does not exist. See https://beta.nextjs.org/docs/api-reference/notfound
 function getProject(slug: string): generated.Project {
   const project = generated.allProjects.find((p) => p.slug === slug);
-  // console.log("This is the slug: " + slug);
   if (!project) notFound();
   return project;
 }
@@ -64,47 +64,22 @@ function arrayUnion(a: string[], b: string[]) {
 function getRelatedProjects(project: generated.Project): generated.Project[] { 
   const rankings: { [key: number]: { index: number, score: number }[] } = {};
 
-  // console.log("All Projects: " + allProjects);
-
   generated.allProjects.forEach((project, index) => {
     // console.log("Project: " + project.skills);
     const scores = generated.allProjects.map((otherProject, otherIndex ) => ({
       index: otherIndex,
       score: jaccardIndex(project.skills, otherProject.skills),
     })).filter(({ index: otherIndex }) => otherIndex !== index); // exclude the current project itself
-    
-    // console log each project with their scores
-    /*
-    scores.forEach((score) => {
-      console.log("Project: " + project.title + " with score: " + score.score);
-    });
-    */
 
     rankings[index] = scores.sort((a, b) => b.score - a.score); // sort in descending order
     
   });
-
-  /*
-  // console log all the rankings with their scores with a for loop in descending order
-  for(let i = 0; i < allProjects.length; i++) {
-    console.log("Project: " + allProjects[i].title + " with scores: " + rankings[i].map(({ score }) => score));    
-  }
-  */
 
   // get the raking for the current project
   const currentProjectRanking = rankings[generated.allProjects.indexOf(project)];
 
   // related projects are the top 3 projects with the highest scores
   const relatedProjects: generated.Project[] = currentProjectRanking.slice(0, 3).map(({ index }) => generated.allProjects[index]);
-
-  /*
-  console.log("current ranking: " + currentProjectRanking.map(({ score }) => score));
-
-  // console log the related projects with their skills and relevant scores
-  relatedProjects.forEach((relatedProject) => {
-    console.log("Related Project: " + relatedProject.title + " with skills: " + relatedProject.skills + " with score: " + jaccardIndex(project.skills, relatedProject.skills));
-  });
-  */
 
   return relatedProjects;
 
@@ -133,7 +108,7 @@ export default function Project({ params }: { params: { slug: string } }) {
               {/* Image Section */}
               <div className="relative h-40 md:h-60 lg:h-96 mt-6 shadow-lg">
                 <Image
-                  src={project.imageUrl}
+                  src={getProjectImageUrl(project.imageUrl)}
                   alt={project.title}
                   fill={true}
                   objectFit="cover"
