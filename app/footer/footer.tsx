@@ -92,7 +92,7 @@ const Footer = () => {
             ))}
             <li>
               <a
-                href="https://forms.gle/CrPRraBQXVdDcVS9A"
+                href="https://forms.gle/9zjpFwey6KKjqC7S9"
                 target="_blank"
                 className="text-sm hover:text-blue-600 dark:hover:text-blue-400 transition duration-300 block"
               >
