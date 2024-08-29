@@ -1,11 +1,11 @@
-I've written this Readme as a guide for showing you how to modify the content of the ME lab's website directly using GitHub.
+We've written this Readme as a guide for showing you how to modify the content of the ME lab's website directly using GitHub.
 
 > **_NOTE:_** To modify it, you need to be a part of the `webdevs` team in Me labs' GitHub organization account. The website is hosted in Vercel. Only the admin can push content to the production version of the website. Therefore, if you want to change anything in the website, make a new branch, add your content to it, and lastly make a pull request. The admin (at the moment (August 2024) it is me: Christian Tsalidis) shall be the one to approve it or decline it. In Vercel, there is a limit of 100 GB of available free bandwidth, therefore it is important to try to keep media as optimized as possible. I created an embedded video component for adding YouTube videos in MDX files, allowing us to save bandwidth from videos.
 
 
 ## Questions
 
-If you have any questions, you can create a new issue in the GitHub repository, or you can just ask me directly: Christian Tsalidis (@c-tsalidis) at cvtdz@create.aau.dk
+If you have any questions, you can create a new issue in the GitHub repository, or you can just ask me directly: Razvan Paisa @ rpa@create.aau.dk
 
 ## Add a new project
 
