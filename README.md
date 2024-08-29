@@ -36,6 +36,8 @@ And some body text here.
 
 Some more here.
 
+> **_NOTE:_** Make sure that the image you upload is on a 1:1 ratio.
+
 ## Selected Publications
 - [Caption text](https://melcph.create.aau.dk/)
 
