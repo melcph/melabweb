@@ -198,6 +198,46 @@ const formerMembers: FormerMember[] = [
     role: "visiting researcher",
     url: "https://www.linkedin.com/in/vitogentile/",
   },
+  {
+    name: "Doga Cavdir",
+    role: "Postdoctoral researcher",
+    url: "https://www.dogacavdir.com/",
+  },
+  {
+    name: "Christian Tsalidis",
+    role: "Research Assistant",
+    url: "https://ctsalidis.vercel.app/",
+  },
+  {
+    name: "Kewei Du",
+    role: "Research Assistant",
+    url: "https://dk.linkedin.com/in/kewei-du-971a29232?trk=public_profile_samename-profile",
+  },
+  {
+    name: "Christoffer Bendig Mundbjerg-Sunne",
+    role: "Research Assistant",
+    url: "https://dk.linkedin.com/in/cbms",
+  },
+  {
+    name: "Astrid Pedersen",
+    role: "Student helper",
+    url: "https://www.linkedin.com/in/astrid-pedersen-390296211/",
+  },
+  {
+    name: "Emil L. Christensen",
+    role: "Intern",
+    url: "https://dk.linkedin.com/in/emil-linddahl-christensen-4343701a3",
+  },
+  {
+    name: "Naoki Kameyama",
+    role: "Intern",
+    url: "https://www.linkedin.com/in/mtkame/",
+  },
+  {
+    name: "Elyas Tigre",
+    role: "Intern",
+    url: "https://fr.linkedin.com/in/elyastigre/",
+  },
 ];
 
 const FormerMembers: React.FC = () => {

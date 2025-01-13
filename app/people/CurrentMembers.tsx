@@ -48,12 +48,6 @@ const people: PersonCardProps[] = [
     pictureSrc: getPeopleImageUrl("Carlos.jpg"),
   },
   {
-    name: "Doga Cavdir",
-    role: "Postdoctoral researcher",
-    url: "https://www.dogacavdir.com/",
-    pictureSrc: getPeopleImageUrl("Doga.png"),
-  },
-  {
     name: "Emil R. Høeg",
     role: "Postdoctoral Researcher",
     url: "http://personprofil.aau.dk/136589",
@@ -61,7 +55,7 @@ const people: PersonCardProps[] = [
   },
   {
     name: "Razvan Paisa",
-    role: "PhD Fellow",
+    role: "Postdoctoral Researcher",
     url: "http://personprofil.aau.dk/131866?lang=en",
     pictureSrc: getPeopleImageUrl("Razvan.png"),
   },
@@ -90,65 +84,31 @@ const people: PersonCardProps[] = [
     pictureSrc: getPeopleImageUrl("Francesco_Ganis.png"),
   },
   {
+    name: "Scott Naylor",
+    role: "Research Assistant",
+    url: "https://www.linkedin.com/in/snaylo/",
+    pictureSrc: getPeopleImageUrl("Scott.png"),
+  },
+  {
+    name: "Signe T. Henriksen",
+    role: "Research Assistant",
+    url: "https://www.linkedin.com/in/signe-toftgaard-henriksen/",
+    pictureSrc: getPeopleImageUrl("Signe.png"),
+  },
+  {
     name: "Mels Jagt",
     role: "Research Assistant",
     url: "http://www.linkedin.com/in/mels-jagt-81a4301a6",
     pictureSrc: getPeopleImageUrl("mels.png"),
   },
-  {
-    name: "Christian Tsalidis",
-    role: "Research Assistant",
-    url: "https://ctsalidis.vercel.app/",
-    pictureSrc: getPeopleImageUrl("Christian.jpg"),
-  },
-  {
-    name: "Kewei Du",
-    role: "Research Assistant",
-    url: "https://dk.linkedin.com/in/kewei-du-971a29232?trk=public_profile_samename-profile",
-    pictureSrc: getPeopleImageUrl("kewei.jpg"),
-  },
-  {
-    name: "Christoffer Bendig Mundbjerg-Sunne",
-    role: "Research Assistant",
-    url: "https://dk.linkedin.com/in/cbms",
-    pictureSrc: getPeopleImageUrl("christoffer.jpg"),
-  },
-  {
-    name: "Astrid Pedersen",
-    role: "Student helper",
-    url: "https://www.linkedin.com/in/astrid-pedersen-390296211/",
-    pictureSrc: getPeopleImageUrl("Astrid.png"),
-  },
-  {
-    name: "Signe T. Henriksen",
-    role: "Student helper",
-    url: "https://www.linkedin.com/in/signe-toftgaard-henriksen/",
-    pictureSrc: getPeopleImageUrl("Signe.png"),
-  },
+
   {
     name: "Emil S. Hansen",
     role: "Student helper",
     url: "https://www.linkedin.com/in/emil-s%C3%B8nderskov-hansen/",
     pictureSrc: getPeopleImageUrl("Emil_SH.png"),
   },
-  {
-    name: "Emil L. Christensen",
-    role: "Intern",
-    url: "https://dk.linkedin.com/in/emil-linddahl-christensen-4343701a3",
-    pictureSrc: getPeopleImageUrl("Emil_lc.jpg"),
-  },
-  {
-    name: "Naoki Kameyama",
-    role: "Intern",
-    url: "https://www.linkedin.com/in/mtkame/",
-    pictureSrc: getPeopleImageUrl("Naoki.jpg"),
-  },
-  {
-    name: "Elyas Tigre",
-    role: "Intern",
-    url: "https://fr.linkedin.com/in/elyastigre/",
-    pictureSrc: getPeopleImageUrl("elyas.jfif"),
-  },
+
 ];
 
 const CurrentMembers: React.FC = () => {
