@@ -111,6 +111,7 @@ const people: PersonCardProps[] = [
 
 ];
 
+
 const CurrentMembers: React.FC = () => {
   return (
     <div className="flex flex-wrap justify-center">
