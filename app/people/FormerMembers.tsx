@@ -1,6 +1,7 @@
 // components/FormerMembers.tsx
 import React from 'react';
 
+
 interface FormerMember {
   name: string;
   role: string;
