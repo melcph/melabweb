@@ -93,7 +93,9 @@ export default function Project({ params }: { params: { slug: string } }) {
   const MDXContent = useMDXComponent(project.body.code);
 
   const relatedProjects: generated.Project[] = getRelatedProjects(project);
-
+  const isTargetProject =
+  project.title ===
+  "Vibrotactile Augmentation Of Music For Cochlear Implant Users";
   return (
     <>
       <Navigation />
@@ -104,7 +106,7 @@ export default function Project({ params }: { params: { slug: string } }) {
               <h1 className=" text-4xl">
                 {project.title}: {project.description}
               </h1>
-
+    
               {/* Image Section */}
               <div className="relative h-40 md:h-60 lg:h-96 mt-6 shadow-lg">
                 <Image
@@ -117,6 +119,17 @@ export default function Project({ params }: { params: { slug: string } }) {
             </header>
 
             <div className="prose m-6 mt-16 lg:prose-lg prose-quoteless prose-blockquote:text-lg dark:text-white dark:prose-headings:text-white dark:prose-a:text-white dark:prose-blockquote:text-white">
+              {/* Conditional Button */}
+              {isTargetProject && (
+                <div className="mb-8">
+                  <a
+                    href="/studies"
+                    className="bg-blue-400 dark:bg-opacity-50 dark:bg-blue-600 hover:bg-blue-500 dark:hover:bg-blue-700 px-6 py-2 rounded-full text-lg font-semibold transition duration-300 inline-block"
+                  >
+                    Ongoing study - click to join
+                  </a>
+                </div>
+              )}
               <MDXContent components={mdxComponents} />
             </div>
           </article>
