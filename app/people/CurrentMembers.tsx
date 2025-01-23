@@ -91,7 +91,7 @@ const people: PersonCardProps[] = [
   },
   {
     name: "Signe T. Henriksen",
-    role: "Research Assistant",
+    role: "Computer Wizard / Research Assistant",
     url: "https://www.linkedin.com/in/signe-toftgaard-henriksen/",
     pictureSrc: getPeopleImageUrl("Signe.png"),
   },
