@@ -49,6 +49,8 @@ I have written components that you can add to your markdown content, to add more
 image galleries and video components (at the moment only for YouTube videos, contact me or create an issue here to request more embedded
 video services).
 
+For adding any media files, upload them to the "web assets" GitHub repository of the lab: https://github.com/melcph/web-assets . I made this repository to save bandwidth usage on our side, as we are using the free plan in Vercel.
+
 > **_NOTE:_** Ensure that any images you want to add to your project are placed in the `/public/images/projects/` directory of the repository. Use descriptive filenames to make it easy to reference them in your `.mdx` file.
 
 
