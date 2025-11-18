@@ -3,6 +3,7 @@ import Navigation  from "../components/nav";
 import Footer from "../footer/footer";
 import CurrentMembers from "./CurrentMembers";
 
+
 const People = () => {
   return (
     <div className=" min-h-screen">
