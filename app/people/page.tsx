@@ -2,7 +2,6 @@ import React from "react";
 import Navigation  from "../components/nav";
 import Footer from "../footer/footer";
 import CurrentMembers from "./CurrentMembers";
-import FormerMembers from "./FormerMembers";
 
 const People = () => {
   return (
