@@ -29,7 +29,7 @@ const HeroSection: React.FC = () => {
         {/* A paragraph explaining what the lab is */}
         <p className="text-center text-base p-3 lg:text-xl text-zinc-100">
             We develop novel technologies that simulate and augment the senses with a human centered approach.
-            Based in Copenhagen, Denmark, we are part of the Technical Faculty of IT and Design at Aalborg University.
+            Based in Copenhagen, Denmark.
         </p>
         </div>
 
