@@ -37,7 +37,7 @@ const people: PersonCardProps[] = [
   },
   {
     name: "Ali Adjorlu",
-    role: "Assistant Professor",
+    role: "Associate Professor",
     url: "https://vbn.aau.dk/en/persons/126473",
     pictureSrc: getPeopleImageUrl("Ali.png"),
   },
