@@ -72,13 +72,7 @@ const Footer = () => {
         {/*<div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-center">*/}
         <div className="flex flex-col md:flex-row justify-center items-center space-y-8 md:space-y-2 md:space-x-32">
 
-          <ThemeImage
-            alt={"Aalborg University Copenhagen Logo"}
-            srcLight={getLogoUrl("aaucph.png")}
-            srcDark={getLogoUrl("aaucph_white.png")}
-            width={100 * 0.75}
-            height={24 * 0.75}
-          />
+        
 
           <ul className="text-left space-y-1">
             {additionalLinks.map((additionalLink, index) => (
@@ -101,7 +95,7 @@ const Footer = () => {
             </li>
           </ul>
         </div>
-            <p className=" mt-10 p-3 text-xs">We are a research group based at Aalborg University Copenhagen, <br></br> Department of Architecture, Design and Media Technology.</p>
+            <p className=" mt-10 p-3 text-xs">We are a lab based on research and innovation with a focus on technologies for the health sector,.</p>
       </div>
 
       <div className="flex justify-center p-4 pt-4 space-x-4">
