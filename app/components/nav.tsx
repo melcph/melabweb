@@ -29,14 +29,6 @@ const Navigation: React.FC = () => {
                   priority
                 />
               </div>
-              <Image 
-               className="ml-6"
-                src={getLogoUrl("aaucph_white_simple.png")}
-                alt="Aalborg University Copenhagen Logo"
-                width={100*0.5}
-                height={24*0.5}
-                priority
-              />
             </div>
           </Link>
 
