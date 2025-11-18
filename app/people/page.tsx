@@ -14,9 +14,9 @@ const People = () => {
             Who we are
           </h2>
 
-          {/* Faculty members */}
+          {/* Members */}
           <div>
-          {/*}
+          {/*
             <h3 className=" text-center text-base font-semibold leading-8 text-gray-900 dark:text-white mb-4 underline">Faculty members</h3>
           */}
             <div className="flex flex-wrap justify-center">
