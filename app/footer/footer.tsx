@@ -1,7 +1,6 @@
 import {
   FaLinkedin,
   FaGithub,
-  FaTwitter,
   FaInstagram,
   FaFacebook,
   FaYoutube
@@ -16,7 +15,6 @@ const socialMediaIcons = [
     icon: <FaLinkedin />,
   },
   { url: "https://github.com/melcph", icon: <FaGithub /> },
-  { url: "https://twitter.com/melabcph?lang=da", icon: <FaTwitter /> },
   // { url: "https://www.instagram.com/your-instagram-url", icon: <FaInstagram /> },
   { url: "https://www.facebook.com/melabcph/", icon: <FaFacebook /> },
   { url: "https://www.youtube.com/channel/UCJ8u2Z3Hj9Y0Tb5qcGTKMkw", icon: <FaYoutube /> },
@@ -46,9 +44,6 @@ const getSocialMediaIconColor = (url: string) => {
     }
     else if(url.includes("github")) {
         return 'blue-600 dark:gray-400'
-    }
-    else if(url.includes("twitter")) {
-        return 'blue-600 dark:blue-400'
     }
     else if(url.includes("instagram")) {
         return 'pink-600 dark:blue-400'
