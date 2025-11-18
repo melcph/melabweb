@@ -22,14 +22,7 @@ const People = () => {
               <CurrentMembers />
             </div>
           </div>
-        {/* Former members  */}
-        <div className="prose lg:prose-lg dark:text-white dark:prose-headings:text-white dark:prose-a:text-white mt-20">
-          <h2>Former members</h2>
-          <FormerMembers />
-        </div>
-        </div>
-
-
+    
       </div>
 
       <Footer />
