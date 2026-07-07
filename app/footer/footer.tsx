@@ -14,7 +14,6 @@ const socialMediaIcons = [
     url: "https://www.linkedin.com/company/multisensory-experience-lab",
     icon: <FaLinkedin />,
   },
-  { url: "https://github.com/melcph", icon: <FaGithub /> },
   // { url: "https://www.instagram.com/your-instagram-url", icon: <FaInstagram /> },
   { url: "https://www.facebook.com/melabcph/", icon: <FaFacebook /> },
   { url: "https://www.youtube.com/channel/UCJ8u2Z3Hj9Y0Tb5qcGTKMkw", icon: <FaYoutube /> },
@@ -25,13 +24,7 @@ const siteName = "Multisensory Experience Lab";
 
 // additional links, such as: to the university, research, publications, faculty, people, news, contact
 const additionalLinks = [
-  {
-    url: "https://vbn.aau.dk/en/organisations/multisensory-experience-laboratory/publications/",
-    text: "Publications",
-  },
   { url: "/people", text: "People" },
-  // { url: "/news", text: "News" },
-  // { url: "/booking", text: "Booking" },
   { url: "/projects", text: "Projects"},
   { url: "/collaborations", text: "Collaborations"},
   { url: "/contact", text: "Contact" },
@@ -41,9 +34,6 @@ const additionalLinks = [
 const getSocialMediaIconColor = (url: string) => {
     if(url.includes("linkedin")) {
         return 'blue-600 dark:blue-400'
-    }
-    else if(url.includes("github")) {
-        return 'blue-600 dark:gray-400'
     }
     else if(url.includes("instagram")) {
         return 'pink-600 dark:blue-400'
