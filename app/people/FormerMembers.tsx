@@ -12,18 +12,22 @@ const formerMembers: FormerMember[] = [
     {
     name: "Cumhur Erkut",
     role: "Associate Professor",
+      url: "",
   },
   {
     name: "Georgios Triantafyllidis",
     role: "Associate Professor",
+    url: "",
   },
   {
     name: "Lone Percy-Smith",
     role: "Adjunkt Professor",
+    url: "",
   },
   {
     name: "Ali Adjorlu",
     role: "Associate Professor",
+    url: "",
   },
  
   {
