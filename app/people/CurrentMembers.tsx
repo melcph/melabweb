@@ -17,32 +17,6 @@ const people: PersonCardProps[] = [
     url: "http://personprofil.aau.dk/110939",
     pictureSrc: getPeopleImageUrl("Rolf.png"),
   },
-  {
-    name: "Cumhur Erkut",
-    role: "Associate Professor",
-    url: "http://personprofil.aau.dk/130223",
-    pictureSrc: getPeopleImageUrl("Cumhur.png"),
-  },
-  {
-    name: "Georgios Triantafyllidis",
-    role: "Associate Professor",
-    url: "https://vbn.aau.dk/da/persons/127463",
-    pictureSrc: getPeopleImageUrl("Georgios.jpg"),
-  },
-  {
-    name: "Lone Percy-Smith",
-    role: "Adjunkt Professor",
-    url: "https://research.regionh.dk/en/persons/lone-marianne-percy-smith",
-    pictureSrc: getPeopleImageUrl("Lone.png"),
-  },
-  {
-    name: "Ali Adjorlu",
-    role: "Associate Professor",
-    url: "https://vbn.aau.dk/en/persons/126473",
-    pictureSrc: getPeopleImageUrl("Ali.png"),
-  },
- 
-
 ];
 
 
