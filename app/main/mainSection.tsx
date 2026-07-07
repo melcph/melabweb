@@ -103,7 +103,7 @@ const MainSection: React.FC = () => {
             className="bg-blue-400 dark:bg-opacity-50 dark:bg-blue-600 hover:bg-blue-500 dark:hover:bg-blue-700 px-6 py-2 rounded-full text-lg font-semibold transition duration-300"
             variants={animItem}
           >
-            Explore Our Research
+            Explore Our Projects
           </motion.a>
         </motion.div>
       </div>
@@ -118,10 +118,7 @@ const MainSection: React.FC = () => {
 
       <LabDescription />
       <ul>
-        <ResearchCategory
-          title="Basic research"
-          description="We aim to improve multisensory technology and understand its users, including perception, cognition, and affect."
-        />
+       
         <ResearchCategory
           title="Applied research"
           description="We assist and empower specific user groups by means of multisensory technology."
