@@ -9,6 +9,23 @@ interface FormerMember {
 }
 
 const formerMembers: FormerMember[] = [
+    {
+    name: "Cumhur Erkut",
+    role: "Associate Professor",
+  },
+  {
+    name: "Georgios Triantafyllidis",
+    role: "Associate Professor",
+  },
+  {
+    name: "Lone Percy-Smith",
+    role: "Adjunkt Professor",
+  },
+  {
+    name: "Ali Adjorlu",
+    role: "Associate Professor",
+  },
+ 
   {
     name: "Anastasia Andreasen",
     role: "research assistant",
