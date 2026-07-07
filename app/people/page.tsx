@@ -1,5 +1,5 @@
-import Navigation from "@/components/nav";
-import CurrentMembers from "@/components/CurrentMembers";
+import Navigation from "../components/nav";
+import CurrentMembers from "./CurrentMembers";
 
 const People = () => {
   return (
