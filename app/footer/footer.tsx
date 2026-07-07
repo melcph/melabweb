@@ -68,15 +68,6 @@ const Footer = () => {
                 {additionalLink.text}
               </a>
             ))}
-            <li>
-              <a
-                href="https://forms.gle/9zjpFwey6KKjqC7S9"
-                target="_blank"
-                className="text-sm hover:text-blue-600 dark:hover:text-blue-400 transition duration-300 block"
-              >
-                Booking
-              </a>
-            </li>
           </ul>
         </div>
             <p className=" mt-10 p-3 text-xs">We are a lab based on research and innovation with a focus on technologies for the health sector,.</p>
