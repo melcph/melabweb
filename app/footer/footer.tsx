@@ -1,6 +1,5 @@
 import {
   FaLinkedin,
-  FaGithub,
   FaInstagram,
   FaFacebook,
   FaYoutube
